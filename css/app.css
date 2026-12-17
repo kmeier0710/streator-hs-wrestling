@@ -1,0 +1,7 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0a0a0a; color: #f4f4f4; }
+body { font-family: "Helvetica Neue", Arial, sans-serif; }
+button, input, select { font-family: inherit; }
+button { cursor: pointer; }
+a { color: #cfcfcf; }
+img { border: 0; }

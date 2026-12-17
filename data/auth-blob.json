@@ -1,0 +1,9 @@
+{
+  "sealed": true,
+  "kdf": "PBKDF2",
+  "hash": "SHA-256",
+  "iterations": 600000,
+  "salt": "AKurU5UHfuArTC/Lt8f/wQ==",
+  "iv": "RVjPb4YkjX5ajQn7",
+  "ct": "JlGyZpCOZWoZ4LocNiJcjlPAcPuwr/DZMIfK8zFaeLQ2Gua8T0ibNWGECjqS0p00QNbEe0mrxQKv23I2e7RI7to1gUcrPA7lgJDOg827AH9xW9b8K7RcRND57v7iKfvOWhqW2djSCEZdBae6Fw=="
+}

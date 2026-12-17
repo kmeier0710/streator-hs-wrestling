@@ -1,0 +1,3402 @@
+{
+  "season": "2026-27",
+  "today": "2026-12-17",
+  "weights": {
+    "B": [
+      "106",
+      "113",
+      "120",
+      "126",
+      "132",
+      "138",
+      "144",
+      "150",
+      "157",
+      "165",
+      "175",
+      "190",
+      "215",
+      "285"
+    ],
+    "G": [
+      "100",
+      "105",
+      "110",
+      "115",
+      "120",
+      "125",
+      "130",
+      "135",
+      "140",
+      "145",
+      "155",
+      "170",
+      "190",
+      "235"
+    ]
+  },
+  "teams": {
+    "B": {
+      "label": "Streator Township HS · Boys",
+      "sub": "IHSA Class 2A · co-op with Woodland · Head coach Kyle Lowman"
+    },
+    "G": {
+      "label": "Streator Township HS · Girls",
+      "sub": "IHSA girls wrestling · co-op with Woodland (IHSA, through 2027)"
+    }
+  },
+  "sources": {
+    "twB": {
+      "label": "TrackWrestling – boys team (2026-27)",
+      "url": "https://www.trackwrestling.com/tw/seasons/LoadBalance.jsp?seasonId=95515140&gbId=17&pageName=TeamSchedule.jsp;teamId=1900281150"
+    },
+    "twG": {
+      "label": "TrackWrestling – girls team (2026-27)",
+      "url": "https://www.trackwrestling.com/tw/seasons/LoadBalance.jsp?seasonId=95525140&gbId=17&pageName=TeamSchedule.jsp;teamId=1900964150"
+    },
+    "floIceB": {
+      "label": "FloWrestling – ICE boys results",
+      "url": "https://www.flowrestling.org/events/16427059-ice-streator-w-coal-city-peotone-manteno/results"
+    },
+    "floIceG": {
+      "label": "FloWrestling – ICE girls results",
+      "url": "https://www.flowrestling.org/events/16427112-ice-streator-w-coal-city-peotone-manteno/results"
+    },
+    "floHS": {
+      "label": "FloWrestling – Hersher/Streator results",
+      "url": "https://www.flowrestling.org/events/16501139-hersherstreator/results"
+    },
+    "floDw": {
+      "label": "FloWrestling – Dwight/Ridgeview tri",
+      "url": "https://www.flowrestling.org/events/16551854-tri-with-dwight-streator-and-ridgeview-lexington/information"
+    },
+    "floVaughn": {
+      "label": "FloWrestling – Lailah Vaughn",
+      "url": "https://www.flowrestling.org/people/0Dv3s2qn6h2P8Mqhl-lailah-vaughn"
+    },
+    "floYacko": {
+      "label": "FloWrestling – Addison Yacko",
+      "url": "https://www.flowrestling.org/people/0DcQdNPiEjxCgYFfn-addison-yacko"
+    },
+    "floOrozco": {
+      "label": "FloWrestling – Angela Orozco Medina",
+      "url": "https://www.flowrestling.org/people/0D6UnYsu2vlfyDqp5-angela-orozco-medina"
+    },
+    "floTS": {
+      "label": "FloWrestling – Makayla Turner-Stitts",
+      "url": "https://www.flowrestling.org/people/0DnBNCX8JdWq4Hted-makayla-turner-stitts"
+    },
+    "iwcoa": {
+      "label": "IWCOA Roundup 12/9/2026",
+      "url": "https://www.iwcoa.net/illinois%20%20wrestling%20%20roundup%2012/09/2026"
+    },
+    "shawSen": {
+      "label": "Shaw Local – Times Saturday Roundup (Dec 5)",
+      "url": "https://www.shawlocal.com/illinois-valley/2026/12/06/seneca-marquette-wrestlers-win-brackets-at-weekendtournaments-the-times-saturday-roundup/"
+    },
+    "shawMunch": {
+      "label": "Shaw Local – Times Saturday Roundup (Dec 12)",
+      "url": "https://www.shawlocal.com/illinois-valley/2026/12/13/marquette-boys-wrestling-team-multiple-area-individuals-win-tourney-titles-the-times-saturday-roundup/"
+    },
+    "shawBB": {
+      "label": "Shaw Local – girls wrestling",
+      "url": "https://shawlocal.com/tags/girls-wrestling"
+    },
+    "shawDek": {
+      "label": "Shaw Local – DeKalb hosts 2027 girls state",
+      "url": "https://www.shawlocal.com/daily-chronicle/2026/10/22/dekalb-high-school-is-last-minute-selection-to-host-2027-girls-wrestling-state-championships/"
+    },
+    "ihsa2A": {
+      "label": "IHSA Class 2A boys site assignments",
+      "url": "https://www.ihsa.org/data/wr/2assign.htm"
+    },
+    "ihsaBC": {
+      "label": "IHSA boys wrestling calendar",
+      "url": "https://www.ihsa.org/sports/boys-wrestling/calendar"
+    },
+    "ihsaGC": {
+      "label": "IHSA girls wrestling calendar",
+      "url": "https://www.ihsa.org/sports/girls-wrestling/calendar"
+    },
+    "ihsaGS": {
+      "label": "IHSA girls wrestling sites",
+      "url": "https://www.ihsa.org/data/wrg/1site.htm"
+    },
+    "ihsaCoop": {
+      "label": "IHSA co-op list",
+      "url": "https://www.ihsa.org/data/school/coop.htm"
+    },
+    "maxpreps": {
+      "label": "MaxPreps – Streator wrestling",
+      "url": "https://www.maxpreps.com/il/streator/streator-bulldogs/wrestling/"
+    }
+  },
+  "wrestlers": [
+    {
+      "id": "b0",
+      "name": "Brody Sliker",
+      "g": "B",
+      "wt": "120",
+      "gr": "So.",
+      "lvl": "Varsity"
+    },
+    {
+      "id": "b1",
+      "name": "Keegan Spellious",
+      "g": "B",
+      "wt": "120",
+      "gr": "So.",
+      "lvl": "Varsity · JV"
+    },
+    {
+      "id": "b2",
+      "name": "Jude Fuentes",
+      "g": "B",
+      "wt": "126",
+      "gr": "Fr.",
+      "lvl": "Varsity"
+    },
+    {
+      "id": "b3",
+      "name": "Ved Chaudhari",
+      "g": "B",
+      "wt": "144",
+      "gr": "Jr.",
+      "lvl": "Varsity"
+    },
+    {
+      "id": "b4",
+      "name": "Sebastian Flores",
+      "g": "B",
+      "wt": "144",
+      "gr": "Jr.",
+      "lvl": "Varsity"
+    },
+    {
+      "id": "b5",
+      "name": "Bruxton Chalkey",
+      "g": "B",
+      "wt": "150",
+      "gr": "Jr.",
+      "lvl": "Varsity"
+    },
+    {
+      "id": "b6",
+      "name": "Ted Neuman",
+      "g": "B",
+      "wt": "165",
+      "gr": "Sr.",
+      "lvl": "Varsity"
+    },
+    {
+      "id": "b7",
+      "name": "Carter Heider",
+      "g": "B",
+      "wt": "165",
+      "gr": "So.",
+      "lvl": ""
+    },
+    {
+      "id": "b8",
+      "name": "Joshian Quinones",
+      "g": "B",
+      "wt": "175",
+      "gr": "Fr.",
+      "lvl": "Varsity"
+    },
+    {
+      "id": "b9",
+      "name": "Noah Pryor",
+      "g": "B",
+      "wt": "215",
+      "gr": "So.",
+      "lvl": ""
+    },
+    {
+      "id": "b10",
+      "name": "Bryson Flores-White",
+      "g": "B",
+      "wt": "215",
+      "gr": "Fr.",
+      "lvl": "Varsity"
+    },
+    {
+      "id": "b11",
+      "name": "Zander Austin",
+      "g": "B",
+      "wt": "285",
+      "gr": "Jr.",
+      "lvl": ""
+    },
+    {
+      "id": "b12",
+      "name": "Ricardo Armenta",
+      "g": "B",
+      "wt": "285",
+      "gr": "Sr.",
+      "lvl": "Varsity"
+    },
+    {
+      "id": "b13",
+      "name": "Cooper Magana",
+      "g": "B",
+      "wt": "285",
+      "gr": "Fr.",
+      "lvl": "Varsity"
+    },
+    {
+      "id": "b14",
+      "name": "Alijah Henson",
+      "g": "B",
+      "wt": "",
+      "gr": "So.",
+      "lvl": ""
+    },
+    {
+      "id": "b15",
+      "name": "Ryan Foster",
+      "g": "B",
+      "wt": "",
+      "gr": "Fr.",
+      "lvl": ""
+    },
+    {
+      "id": "g0",
+      "name": "Bonnie Baker",
+      "g": "G",
+      "wt": "",
+      "gr": "So.",
+      "lvl": ""
+    },
+    {
+      "id": "g1",
+      "name": "Addison Yacko",
+      "g": "G",
+      "wt": "115",
+      "gr": "Sr.",
+      "lvl": ""
+    },
+    {
+      "id": "g2",
+      "name": "Lailah Vaughn",
+      "g": "G",
+      "wt": "120",
+      "gr": "Jr.",
+      "lvl": ""
+    },
+    {
+      "id": "g3",
+      "name": "Payton Henson",
+      "g": "G",
+      "wt": "125",
+      "gr": "Sr.",
+      "lvl": ""
+    },
+    {
+      "id": "g4",
+      "name": "Olivia Wheeler",
+      "g": "G",
+      "wt": "125",
+      "gr": "Sr.",
+      "lvl": ""
+    },
+    {
+      "id": "g5",
+      "name": "Johanna Lopez",
+      "g": "G",
+      "wt": "130",
+      "gr": "Fr.",
+      "lvl": ""
+    },
+    {
+      "id": "g6",
+      "name": "Angela Orozco Medina",
+      "g": "G",
+      "wt": "135",
+      "gr": "Jr.",
+      "lvl": ""
+    },
+    {
+      "id": "g7",
+      "name": "Makayla Turner-Stitts",
+      "g": "G",
+      "wt": "140",
+      "gr": "Jr.",
+      "lvl": ""
+    }
+  ],
+  "events": [
+    {
+      "id": "b1",
+      "g": "B",
+      "name": "IVC Quad @ Chillicothe",
+      "date": "2026-11-24",
+      "loc": "Chillicothe (Illinois Valley Central)",
+      "kind": "Duals",
+      "team": "",
+      "note": "Duals vs. Illinois Valley Central, Limestone and Morton. Team scores are not posted.",
+      "src": [
+        "twB"
+      ]
+    },
+    {
+      "id": "b2",
+      "g": "B",
+      "name": "Plano Quad",
+      "date": "2026-11-25",
+      "loc": "Plano",
+      "kind": "Duals",
+      "team": "",
+      "note": "Duals vs. Plano, LaSalle-Peru and Peoria Manual. Team scores are not posted.",
+      "src": [
+        "twB"
+      ]
+    },
+    {
+      "id": "b3",
+      "g": "B",
+      "name": "Pontiac Quad",
+      "date": "2026-12-02",
+      "loc": "Pontiac",
+      "kind": "Duals",
+      "team": "",
+      "note": "TrackWrestling lists Pontiac, Herscher, El Paso-Gridley and Streator; bouts are posted vs. Pontiac and El Paso-Gridley only.",
+      "src": [
+        "twB"
+      ]
+    },
+    {
+      "id": "b4",
+      "g": "B",
+      "name": "Seneca Fighting Irish Invite",
+      "date": "2026-12-05",
+      "loc": "Seneca",
+      "kind": "Tournament",
+      "team": "17th of 19",
+      "note": "Brody Sliker placed 4th at 120.",
+      "src": [
+        "twB",
+        "shawSen"
+      ]
+    },
+    {
+      "id": "b5",
+      "g": "B",
+      "name": "Tri: Dwight & Ridgeview-Lexington",
+      "date": "2026-12-08",
+      "loc": "",
+      "kind": "Duals",
+      "team": "",
+      "note": "Team scores are not posted.",
+      "src": [
+        "twB",
+        "floDw"
+      ]
+    },
+    {
+      "id": "b6",
+      "g": "B",
+      "name": "ICE @ Streator w/ Coal City, Peotone, Manteno",
+      "date": "2026-12-10",
+      "loc": "Streator Township HS",
+      "kind": "Duals",
+      "team": "Coal City 78, Streator 0",
+      "note": "Peotone and Manteno: no results are posted on TrackWrestling or FloWrestling. The Peotone bouts below are listed with no result.",
+      "src": [
+        "floIceB",
+        "twB"
+      ]
+    },
+    {
+      "id": "b7",
+      "g": "B",
+      "name": "28th (Hoger) Walther Invitational",
+      "date": "2026-12-12",
+      "loc": "",
+      "kind": "Tournament",
+      "team": "",
+      "note": "",
+      "src": [
+        "twB"
+      ]
+    },
+    {
+      "id": "b8",
+      "g": "B",
+      "name": "Streator w/ Ottawa, Mendota, St. Bede",
+      "date": "2026-12-17",
+      "loc": "",
+      "kind": "Duals",
+      "team": "",
+      "note": "Today. No results posted yet.",
+      "src": [
+        "twB"
+      ]
+    },
+    {
+      "id": "b9",
+      "g": "B",
+      "name": "Wilmington JV Invitational",
+      "date": "2026-12-19",
+      "loc": "",
+      "kind": "Tournament",
+      "team": "",
+      "note": "",
+      "src": [
+        "twB"
+      ]
+    },
+    {
+      "id": "b10",
+      "g": "B",
+      "name": "Clinton Holiday Invitational",
+      "date": "2026-12-19",
+      "loc": "",
+      "kind": "Tournament",
+      "team": "",
+      "note": "",
+      "src": [
+        "twB"
+      ]
+    },
+    {
+      "id": "b11",
+      "g": "B",
+      "name": "41st Prairie Central Hawk Classic",
+      "date": "2027-01-09",
+      "loc": "",
+      "kind": "Tournament",
+      "team": "",
+      "note": "",
+      "src": [
+        "twB"
+      ]
+    },
+    {
+      "id": "bp1",
+      "g": "B",
+      "name": "IHSA 2A Regional – Geneseo",
+      "date": "2027-02-06",
+      "loc": "Wharton Field House, Moline",
+      "kind": "IHSA",
+      "team": "",
+      "note": "Streator (Twp.) [Coop] is assigned here. Seed meeting Thu., Feb 4.",
+      "src": [
+        "ihsa2A",
+        "ihsaBC"
+      ]
+    },
+    {
+      "id": "bp2",
+      "g": "B",
+      "name": "IHSA 2A Sectional – Sycamore",
+      "date": "2027-02-12",
+      "dateTxt": "Feb 12-13, 2027",
+      "loc": "Sycamore H.S.",
+      "kind": "IHSA",
+      "team": "",
+      "note": "",
+      "src": [
+        "ihsa2A",
+        "ihsaBC"
+      ]
+    },
+    {
+      "id": "bp3",
+      "g": "B",
+      "name": "IHSA 2A Individual State Final",
+      "date": "2027-02-18",
+      "dateTxt": "Feb 18-20, 2027",
+      "loc": "State Farm Center, Champaign",
+      "kind": "IHSA",
+      "team": "",
+      "note": "",
+      "src": [
+        "ihsa2A",
+        "ihsaBC"
+      ]
+    },
+    {
+      "id": "bp4",
+      "g": "B",
+      "name": "IHSA 2A Dual Team Sectional",
+      "date": "2027-02-23",
+      "loc": "Site TBA (IHSA)",
+      "kind": "IHSA",
+      "team": "",
+      "note": "",
+      "src": [
+        "ihsa2A",
+        "ihsaBC"
+      ]
+    },
+    {
+      "id": "bp5",
+      "g": "B",
+      "name": "IHSA 2A Dual Team State Final",
+      "date": "2027-02-27",
+      "loc": "U. of Illinois, Champaign",
+      "kind": "IHSA",
+      "team": "",
+      "note": "",
+      "src": [
+        "ihsa2A",
+        "ihsaBC"
+      ]
+    },
+    {
+      "id": "g1",
+      "g": "G",
+      "name": "BBCHS Girls Scramble",
+      "date": "2026-11-11",
+      "loc": "Bradley-Bourbonnais",
+      "kind": "Tournament",
+      "team": "",
+      "note": "",
+      "src": [
+        "twG",
+        "floVaughn",
+        "floOrozco",
+        "floTS",
+        "shawBB"
+      ]
+    },
+    {
+      "id": "g2",
+      "g": "G",
+      "name": "IVC Quad @ Chillicothe",
+      "date": "2026-11-24",
+      "loc": "Chillicothe (Illinois Valley Central)",
+      "kind": "Duals",
+      "team": "",
+      "note": "Duals vs. Illinois Valley Central, Limestone and Morton. Team scores are not posted.",
+      "src": [
+        "twG",
+        "floVaughn",
+        "floYacko",
+        "floOrozco"
+      ]
+    },
+    {
+      "id": "g3",
+      "g": "G",
+      "name": "Plano w/ LaSalle-Peru, Peoria Manual",
+      "date": "2026-11-25",
+      "loc": "Plano",
+      "kind": "Duals",
+      "team": "",
+      "note": "On the TrackWrestling schedule; no Streator girls bouts are posted.",
+      "src": [
+        "twG"
+      ]
+    },
+    {
+      "id": "g4",
+      "g": "G",
+      "name": "Pontiac (Herscher, El Paso-Gridley)",
+      "date": "2026-12-02",
+      "loc": "Pontiac",
+      "kind": "Duals",
+      "team": "Streator 12, Pontiac 0",
+      "note": "FloWrestling lists the event as Hersher/Streator. No Streator vs. Herscher dual is listed; the El Paso-Gridley bout is from TrackWrestling.",
+      "src": [
+        "twG",
+        "floHS"
+      ]
+    },
+    {
+      "id": "g5",
+      "g": "G",
+      "name": "Olympia Varsity Girls Tournament",
+      "date": "2026-12-05",
+      "loc": "Olympia HS, Stanford",
+      "kind": "Tournament",
+      "team": "7th of 24 · 89 pts",
+      "note": "",
+      "src": [
+        "twG",
+        "iwcoa",
+        "floVaughn",
+        "floYacko"
+      ]
+    },
+    {
+      "id": "g6",
+      "g": "G",
+      "name": "ICE @ Streator w/ Coal City, Peotone, Manteno",
+      "date": "2026-12-10",
+      "loc": "Streator Township HS",
+      "kind": "Duals",
+      "team": "Streator 24, Coal City 24 · Peotone 66, Streator 17",
+      "note": "Manteno had no girls entered.",
+      "src": [
+        "floIceG",
+        "twG"
+      ]
+    },
+    {
+      "id": "g7",
+      "g": "G",
+      "name": "The Munch Girls Pontiac Invitational",
+      "date": "2026-12-12",
+      "loc": "Pontiac",
+      "kind": "Tournament",
+      "team": "",
+      "note": "",
+      "src": [
+        "twG",
+        "shawMunch",
+        "floYacko"
+      ]
+    },
+    {
+      "id": "g8",
+      "g": "G",
+      "name": "Streator w/ Ottawa, Mendota, St. Bede",
+      "date": "2026-12-17",
+      "loc": "",
+      "kind": "Duals",
+      "team": "",
+      "note": "Today. No results posted yet.",
+      "src": [
+        "twG"
+      ]
+    },
+    {
+      "id": "g9",
+      "g": "G",
+      "name": "Boilermaker Battle",
+      "date": "2026-12-22",
+      "loc": "",
+      "kind": "Tournament",
+      "team": "",
+      "note": "",
+      "src": [
+        "twG"
+      ]
+    },
+    {
+      "id": "g10",
+      "g": "G",
+      "name": "Two Rivers Throwdown",
+      "date": "2026-12-29",
+      "loc": "",
+      "kind": "Tournament",
+      "team": "",
+      "note": "",
+      "src": [
+        "twG"
+      ]
+    },
+    {
+      "id": "g11",
+      "g": "G",
+      "name": "Canton Girls Invitational",
+      "date": "2027-01-02",
+      "loc": "",
+      "kind": "Tournament",
+      "team": "",
+      "note": "",
+      "src": [
+        "twG"
+      ]
+    },
+    {
+      "id": "gp1",
+      "g": "G",
+      "name": "IHSA Girls Regionals",
+      "date": "2027-01-16",
+      "loc": "",
+      "kind": "IHSA",
+      "team": "",
+      "note": "Seed meeting Wed., Jan 13. IHSA lists Streator (Twp.) as a regional site; its sectional is TBA and school assignments are not posted.",
+      "src": [
+        "ihsaGC",
+        "ihsaGS"
+      ]
+    },
+    {
+      "id": "gp2",
+      "g": "G",
+      "name": "IHSA Girls Sectionals",
+      "date": "2027-01-22",
+      "dateTxt": "Jan 22-23, 2027",
+      "loc": "",
+      "kind": "IHSA",
+      "team": "",
+      "note": "",
+      "src": [
+        "ihsaGC",
+        "ihsaGS"
+      ]
+    },
+    {
+      "id": "gp3",
+      "g": "G",
+      "name": "IHSA Girls State Final",
+      "date": "2027-01-29",
+      "dateTxt": "Jan 29-30, 2027",
+      "loc": "DeKalb HS",
+      "kind": "IHSA",
+      "team": "",
+      "note": "",
+      "src": [
+        "ihsaGC",
+        "shawDek"
+      ]
+    }
+  ],
+  "matches": [
+    {
+      "id": "m0",
+      "w": "g1",
+      "e": "g2",
+      "r": "W",
+      "m": "FALL",
+      "det": "1:24",
+      "opp": "Laken Wears",
+      "sch": "Chillicothe (IVC)",
+      "rnd": "Dual vs. Chillicothe (Illinois Valley Central)",
+      "wt": "115"
+    },
+    {
+      "id": "m1",
+      "w": "g1",
+      "e": "g5",
+      "r": "W",
+      "m": "FALL",
+      "det": "0:22",
+      "opp": "Carly Watson",
+      "sch": "Danville",
+      "rnd": "Champ. Round 1",
+      "wt": "115"
+    },
+    {
+      "id": "m2",
+      "w": "g1",
+      "e": "g5",
+      "r": "W",
+      "m": "FALL",
+      "det": "1:16",
+      "opp": "AJ Serna",
+      "sch": "Normal (Community)",
+      "rnd": "Quarterfinals",
+      "wt": "115"
+    },
+    {
+      "id": "m3",
+      "w": "g1",
+      "e": "g5",
+      "r": "W",
+      "m": "FALL",
+      "det": "1:23",
+      "opp": "Norah Minuth",
+      "sch": "Coal City",
+      "rnd": "Semifinals",
+      "wt": "115"
+    },
+    {
+      "id": "m4",
+      "w": "g1",
+      "e": "g5",
+      "r": "W",
+      "m": "FALL",
+      "det": "1:49",
+      "opp": "Kate Wochner",
+      "sch": "Fithian (Oakwood)",
+      "rnd": "1st Place Match",
+      "wt": "115"
+    },
+    {
+      "id": "m5",
+      "w": "g1",
+      "e": "g6",
+      "r": "W",
+      "m": "FALL",
+      "det": "",
+      "opp": "Alyssa Spiewak",
+      "sch": "Coal City",
+      "rnd": "Dual vs. Coal City",
+      "wt": "115"
+    },
+    {
+      "id": "m6",
+      "w": "g1",
+      "e": "g6",
+      "r": "W",
+      "m": "FALL",
+      "det": "",
+      "opp": "Bailey Schultz",
+      "sch": "Peotone",
+      "rnd": "Dual vs. Peotone",
+      "wt": "115"
+    },
+    {
+      "id": "m7",
+      "w": "g1",
+      "e": "g7",
+      "r": "W",
+      "m": "BYE",
+      "det": "",
+      "opp": "",
+      "sch": "",
+      "rnd": "Champ. Round 1",
+      "wt": "115"
+    },
+    {
+      "id": "m8",
+      "w": "g1",
+      "e": "g7",
+      "r": "W",
+      "m": "MAJOR",
+      "det": "18-5",
+      "opp": "Leah White",
+      "sch": "Peoria (Richwoods)",
+      "rnd": "Champ. Round 2",
+      "wt": "115"
+    },
+    {
+      "id": "m9",
+      "w": "g1",
+      "e": "g7",
+      "r": "W",
+      "m": "FALL",
+      "det": "1:37",
+      "opp": "Elle Espinoza",
+      "sch": "Hoopeston (H. Area)",
+      "rnd": "Quarterfinals",
+      "wt": "115"
+    },
+    {
+      "id": "m10",
+      "w": "g1",
+      "e": "g7",
+      "r": "L",
+      "m": "TECH",
+      "det": "18-1 3:49",
+      "opp": "Khole Perez",
+      "sch": "Granville (Putnam County)",
+      "rnd": "Semifinals",
+      "wt": "115"
+    },
+    {
+      "id": "m11",
+      "w": "g1",
+      "e": "g7",
+      "r": "W",
+      "m": "DEC",
+      "det": "9-2",
+      "opp": "Norah Minuth",
+      "sch": "Coal City",
+      "rnd": "3rd Place Match",
+      "wt": "115"
+    },
+    {
+      "id": "m12",
+      "w": "g2",
+      "e": "g1",
+      "r": "W",
+      "m": "FALL",
+      "det": "0:17",
+      "opp": "Key`mijah Richardson",
+      "sch": "Rantoul",
+      "rnd": "Round 1",
+      "wt": "120"
+    },
+    {
+      "id": "m13",
+      "w": "g2",
+      "e": "g1",
+      "r": "W",
+      "m": "FALL",
+      "det": "3:00",
+      "opp": "Teagan Sforza",
+      "sch": "Bradley (B.-Bourbonnais)",
+      "rnd": "Round 1",
+      "wt": "120"
+    },
+    {
+      "id": "m14",
+      "w": "g2",
+      "e": "g2",
+      "r": "W",
+      "m": "FALL",
+      "det": "",
+      "opp": "Kaia Hale",
+      "sch": "Bartonville (Limestone)",
+      "rnd": "Dual vs. Bartonville (Limestone)",
+      "wt": "120"
+    },
+    {
+      "id": "m15",
+      "w": "g2",
+      "e": "g2",
+      "r": "W",
+      "m": "FALL",
+      "det": "",
+      "opp": "Natalyn Simpson",
+      "sch": "Morton",
+      "rnd": "Dual vs. Morton",
+      "wt": "125"
+    },
+    {
+      "id": "m16",
+      "w": "g2",
+      "e": "g5",
+      "r": "W",
+      "m": "FALL",
+      "det": "0:22",
+      "opp": "Lily Robinson",
+      "sch": "Stanford (Olympia)",
+      "rnd": "Champ. Round 1",
+      "wt": "120"
+    },
+    {
+      "id": "m17",
+      "w": "g2",
+      "e": "g5",
+      "r": "W",
+      "m": "FALL",
+      "det": "0:27",
+      "opp": "Ketzia Leon",
+      "sch": "Danville",
+      "rnd": "Quarterfinals",
+      "wt": "120"
+    },
+    {
+      "id": "m18",
+      "w": "g2",
+      "e": "g5",
+      "r": "W",
+      "m": "FALL",
+      "det": "1:05",
+      "opp": "Manel Ounissi",
+      "sch": "Champaign (Centennial)",
+      "rnd": "Semifinals",
+      "wt": "120"
+    },
+    {
+      "id": "m19",
+      "w": "g2",
+      "e": "g5",
+      "r": "L",
+      "m": "MAJOR",
+      "det": "12-1",
+      "opp": "Kaori Karas",
+      "sch": "Mt. Zion",
+      "rnd": "1st Place Match",
+      "wt": "120"
+    },
+    {
+      "id": "m20",
+      "w": "g2",
+      "e": "g6",
+      "r": "W",
+      "m": "FALL",
+      "det": "",
+      "opp": "Norah Minuth",
+      "sch": "Coal City",
+      "rnd": "Dual vs. Coal City",
+      "wt": "120"
+    },
+    {
+      "id": "m21",
+      "w": "g2",
+      "e": "g6",
+      "r": "W",
+      "m": "TECH",
+      "det": "16-0",
+      "opp": "Lilla Gall",
+      "sch": "Peotone",
+      "rnd": "Dual vs. Peotone",
+      "wt": "120"
+    },
+    {
+      "id": "m22",
+      "w": "g3",
+      "e": "g1",
+      "r": "W",
+      "m": "FALL",
+      "det": "",
+      "opp": "Zelda Papineau",
+      "sch": "Clifton (Central)",
+      "rnd": "Round 1",
+      "wt": "130"
+    },
+    {
+      "id": "m23",
+      "w": "g3",
+      "e": "g1",
+      "r": "W",
+      "m": "FALL",
+      "det": "",
+      "opp": "Lillian Mendez",
+      "sch": "Crete (Illinois Lutheran)",
+      "rnd": "Round 1",
+      "wt": "130"
+    },
+    {
+      "id": "m24",
+      "w": "g3",
+      "e": "g2",
+      "r": "L",
+      "m": "FALL",
+      "det": "2:50",
+      "opp": "Michaela Hittle",
+      "sch": "Chillicothe (IVC)",
+      "rnd": "Dual vs. Chillicothe (IVC)",
+      "wt": "130"
+    },
+    {
+      "id": "m25",
+      "w": "g3",
+      "e": "g4",
+      "r": "W",
+      "m": "FALL",
+      "det": "",
+      "opp": "Anabell Southern",
+      "sch": "El Paso (E.P.-Gridley)",
+      "rnd": "Dual vs. El Paso (E.P.-Gridley)",
+      "wt": "125"
+    },
+    {
+      "id": "m26",
+      "w": "g3",
+      "e": "g5",
+      "r": "W",
+      "m": "BYE",
+      "det": "",
+      "opp": "",
+      "sch": "",
+      "rnd": "Champ. Round 1",
+      "wt": "125"
+    },
+    {
+      "id": "m27",
+      "w": "g3",
+      "e": "g5",
+      "r": "W",
+      "m": "FALL",
+      "det": "0:50",
+      "opp": "Maribelle Uhe",
+      "sch": "Normal (Community West)",
+      "rnd": "Quarterfinals",
+      "wt": "125"
+    },
+    {
+      "id": "m28",
+      "w": "g3",
+      "e": "g5",
+      "r": "W",
+      "m": "FALL",
+      "det": "0:47",
+      "opp": "Lilyana Malagon",
+      "sch": "Chillicothe (IVC)",
+      "rnd": "Semifinals",
+      "wt": "125"
+    },
+    {
+      "id": "m29",
+      "w": "g3",
+      "e": "g5",
+      "r": "W",
+      "m": "FALL",
+      "det": "1:16",
+      "opp": "Anabell Southern",
+      "sch": "El Paso (E.P.-Gridley)",
+      "rnd": "1st Place Match",
+      "wt": "125"
+    },
+    {
+      "id": "m30",
+      "w": "g3",
+      "e": "g6",
+      "r": "L",
+      "m": "FALL",
+      "det": "",
+      "opp": "Riley Kuder",
+      "sch": "Coal City",
+      "rnd": "Dual vs. Coal City",
+      "wt": "130"
+    },
+    {
+      "id": "m31",
+      "w": "g3",
+      "e": "g6",
+      "r": "W",
+      "m": "FALL",
+      "det": "",
+      "opp": "DeLanie Monroe",
+      "sch": "Peotone",
+      "rnd": "Dual vs. Peotone",
+      "wt": "130"
+    },
+    {
+      "id": "m32",
+      "w": "g3",
+      "e": "g7",
+      "r": "W",
+      "m": "FALL",
+      "det": "0:39",
+      "opp": "Julieta Martinez",
+      "sch": "Beardstown",
+      "rnd": "Champ. Round 1",
+      "wt": "120"
+    },
+    {
+      "id": "m33",
+      "w": "g3",
+      "e": "g7",
+      "r": "L",
+      "m": "FALL",
+      "det": "1:47",
+      "opp": "lydia king",
+      "sch": "Geneseo",
+      "rnd": "Champ. Round 2",
+      "wt": "120"
+    },
+    {
+      "id": "m34",
+      "w": "g3",
+      "e": "g7",
+      "r": "W",
+      "m": "FALL",
+      "det": "0:59",
+      "opp": "Jacqueline Zenil Hernandez",
+      "sch": "Urbana",
+      "rnd": "Cons. Round 2",
+      "wt": "120"
+    },
+    {
+      "id": "m35",
+      "w": "g3",
+      "e": "g7",
+      "r": "W",
+      "m": "FALL",
+      "det": "0:59",
+      "opp": "Chloe Perez",
+      "sch": "Kankakee (Sr.)",
+      "rnd": "Cons. Round 3",
+      "wt": "120"
+    },
+    {
+      "id": "m36",
+      "w": "g3",
+      "e": "g7",
+      "r": "W",
+      "m": "FALL",
+      "det": "1:24",
+      "opp": "Charity Miguel",
+      "sch": "Gibson City (G.C.-Melvin-Sibley)",
+      "rnd": "Cons. Round 4",
+      "wt": "120"
+    },
+    {
+      "id": "m37",
+      "w": "g3",
+      "e": "g7",
+      "r": "W",
+      "m": "FALL",
+      "det": "0:55",
+      "opp": "Natalyn Simpson",
+      "sch": "Morton",
+      "rnd": "Cons. Semis",
+      "wt": "120"
+    },
+    {
+      "id": "m38",
+      "w": "g3",
+      "e": "g7",
+      "r": "L",
+      "m": "NC",
+      "det": "",
+      "opp": "Maribelle Uhe",
+      "sch": "Normal (Community West)",
+      "rnd": "5th Place Match",
+      "wt": "120"
+    },
+    {
+      "id": "m39",
+      "w": "g4",
+      "e": "g1",
+      "r": "W",
+      "m": "FALL",
+      "det": "",
+      "opp": "Audrey Lobue",
+      "sch": "Clifton (Central)",
+      "rnd": "Round 1",
+      "wt": "125"
+    },
+    {
+      "id": "m40",
+      "w": "g4",
+      "e": "g1",
+      "r": "W",
+      "m": "FALL",
+      "det": "0:50",
+      "opp": "Kailyn Ward",
+      "sch": "Bradley (B.-Bourbonnais)",
+      "rnd": "Round 1",
+      "wt": "125"
+    },
+    {
+      "id": "m41",
+      "w": "g4",
+      "e": "g4",
+      "r": "W",
+      "m": "FALL",
+      "det": "1:23",
+      "opp": "Haylee Oneal",
+      "sch": "Pontiac",
+      "rnd": "Dual vs. Pontiac",
+      "wt": "130"
+    },
+    {
+      "id": "m42",
+      "w": "g4",
+      "e": "g5",
+      "r": "W",
+      "m": "FALL",
+      "det": "1:25",
+      "opp": "Camila Ojeda",
+      "sch": "Normal (Community West)",
+      "rnd": "Champ. Round 1",
+      "wt": "130"
+    },
+    {
+      "id": "m43",
+      "w": "g4",
+      "e": "g5",
+      "r": "L",
+      "m": "TECH",
+      "det": "19-1 2:14",
+      "opp": "Riley Kuder",
+      "sch": "Coal City",
+      "rnd": "Quarterfinals",
+      "wt": "130"
+    },
+    {
+      "id": "m44",
+      "w": "g4",
+      "e": "g5",
+      "r": "W",
+      "m": "FALL",
+      "det": "2:20",
+      "opp": "Haylee Oneal",
+      "sch": "Pontiac",
+      "rnd": "Cons. Round 2",
+      "wt": "130"
+    },
+    {
+      "id": "m45",
+      "w": "g4",
+      "e": "g5",
+      "r": "L",
+      "m": "FALL",
+      "det": "2:16",
+      "opp": "Michaela Hittle",
+      "sch": "Chillicothe (IVC)",
+      "rnd": "Cons. Semis",
+      "wt": "130"
+    },
+    {
+      "id": "m46",
+      "w": "g4",
+      "e": "g6",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Coal City",
+      "rnd": "Dual vs. Coal City",
+      "wt": "125"
+    },
+    {
+      "id": "m47",
+      "w": "g4",
+      "e": "g6",
+      "r": "L",
+      "m": "FALL",
+      "det": "",
+      "opp": "Kennedy Mort",
+      "sch": "Peotone",
+      "rnd": "Dual vs. Peotone",
+      "wt": "125"
+    },
+    {
+      "id": "m48",
+      "w": "g4",
+      "e": "g6",
+      "r": "W",
+      "m": "FALL",
+      "det": "",
+      "opp": "Emma Nading",
+      "sch": "Coal City",
+      "rnd": "Dual vs. Coal City",
+      "wt": "130"
+    },
+    {
+      "id": "m49",
+      "w": "g4",
+      "e": "g7",
+      "r": "W",
+      "m": "FALL",
+      "det": "3:29",
+      "opp": "Tauhnisjha Hart",
+      "sch": "Urbana",
+      "rnd": "Champ. Round 1",
+      "wt": "125"
+    },
+    {
+      "id": "m50",
+      "w": "g4",
+      "e": "g7",
+      "r": "W",
+      "m": "FALL",
+      "det": "0:49",
+      "opp": "Paola Oviedo",
+      "sch": "Champaign (Centennial)",
+      "rnd": "Quarterfinals",
+      "wt": "125"
+    },
+    {
+      "id": "m51",
+      "w": "g4",
+      "e": "g7",
+      "r": "L",
+      "m": "FALL",
+      "det": "2:56",
+      "opp": "Autumn Starr",
+      "sch": "Bloomington",
+      "rnd": "Semifinals",
+      "wt": "125"
+    },
+    {
+      "id": "m52",
+      "w": "g4",
+      "e": "g7",
+      "r": "W",
+      "m": "FALL",
+      "det": "3:13",
+      "opp": "Anabell Southern",
+      "sch": "El Paso (E.P.-Gridley)",
+      "rnd": "3rd Place Match",
+      "wt": "125"
+    },
+    {
+      "id": "m53",
+      "w": "g5",
+      "e": "g1",
+      "r": "L",
+      "m": "FALL",
+      "det": "",
+      "opp": "Hadley King",
+      "sch": "Rantoul",
+      "rnd": "Round 1",
+      "wt": "135"
+    },
+    {
+      "id": "m54",
+      "w": "g5",
+      "e": "g2",
+      "r": "W",
+      "m": "FALL",
+      "det": "",
+      "opp": "Keilana Huynh",
+      "sch": "Bartonville (Limestone)",
+      "rnd": "Dual vs. Bartonville (Limestone)",
+      "wt": "130"
+    },
+    {
+      "id": "m55",
+      "w": "g6",
+      "e": "g1",
+      "r": "W",
+      "m": "FALL",
+      "det": "",
+      "opp": "Serenity McCauley",
+      "sch": "Clifton (Central)",
+      "rnd": "Round 1",
+      "wt": "140"
+    },
+    {
+      "id": "m56",
+      "w": "g6",
+      "e": "g1",
+      "r": "L",
+      "m": "TECH",
+      "det": "16-1 3:30",
+      "opp": "Sophia Domont",
+      "sch": "Bradley (B.-Bourbonnais)",
+      "rnd": "Round 1",
+      "wt": "145"
+    },
+    {
+      "id": "m57",
+      "w": "g6",
+      "e": "g2",
+      "r": "W",
+      "m": "FALL",
+      "det": "",
+      "opp": "Haley Garrett",
+      "sch": "Bartonville (Limestone)",
+      "rnd": "Dual vs. Bartonville (Limestone)",
+      "wt": "135"
+    },
+    {
+      "id": "m58",
+      "w": "g6",
+      "e": "g4",
+      "r": "W",
+      "m": "FALL",
+      "det": "4:48",
+      "opp": "Abbiegail Rapp",
+      "sch": "Pontiac",
+      "rnd": "Dual vs. Pontiac",
+      "wt": "140"
+    },
+    {
+      "id": "m59",
+      "w": "g6",
+      "e": "g6",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Coal City per TrackWrestling (FloWrestling CSV lists Peotone)",
+      "rnd": "Dual vs. Coal City",
+      "wt": "135"
+    },
+    {
+      "id": "m60",
+      "w": "g7",
+      "e": "g1",
+      "r": "L",
+      "m": "FALL",
+      "det": "1:10",
+      "opp": "Sophia Domont",
+      "sch": "Bradley (B.-Bourbonnais)",
+      "rnd": "Round 1",
+      "wt": "145"
+    },
+    {
+      "id": "m61",
+      "w": "b0",
+      "e": "b1",
+      "r": "L",
+      "m": "FALL",
+      "det": "1:03",
+      "opp": "Kaiden Capranica",
+      "sch": "Bartonville (Limestone)",
+      "rnd": "Dual vs. Bartonville (Limestone)",
+      "wt": "126"
+    },
+    {
+      "id": "m62",
+      "w": "b0",
+      "e": "b1",
+      "r": "W",
+      "m": "FALL",
+      "det": "0:31",
+      "opp": "Max Falbo",
+      "sch": "Chillicothe (Illinois Valley Central)",
+      "rnd": "Dual vs. Chillicothe (Illinois Valley Central)",
+      "wt": "120"
+    },
+    {
+      "id": "m63",
+      "w": "b0",
+      "e": "b1",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Morton",
+      "rnd": "Dual vs. Morton",
+      "wt": "120"
+    },
+    {
+      "id": "m64",
+      "w": "b0",
+      "e": "b2",
+      "r": "W",
+      "m": "FALL",
+      "det": "3:43",
+      "opp": "Sam Mussa",
+      "sch": "Plano",
+      "rnd": "Dual vs. Plano",
+      "wt": "120"
+    },
+    {
+      "id": "m65",
+      "w": "b0",
+      "e": "b2",
+      "r": "L",
+      "m": "FALL",
+      "det": "3:17",
+      "opp": "Demetry Parker",
+      "sch": "Peoria (Manual)",
+      "rnd": "Dual vs. Peoria (Manual)",
+      "wt": "120"
+    },
+    {
+      "id": "m66",
+      "w": "b0",
+      "e": "b2",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Peoria (Manual)",
+      "rnd": "Dual vs. Peoria (Manual)",
+      "wt": "126"
+    },
+    {
+      "id": "m67",
+      "w": "b0",
+      "e": "b2",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "LaSalle (L.-Peru)",
+      "rnd": "Dual vs. LaSalle (L.-Peru)",
+      "wt": "120"
+    },
+    {
+      "id": "m68",
+      "w": "b0",
+      "e": "b3",
+      "r": "W",
+      "m": "MAJOR",
+      "det": "10-0",
+      "opp": "Noah Greene",
+      "sch": "El Paso (E.P.-Gridley)",
+      "rnd": "Dual vs. El Paso (E.P.-Gridley)",
+      "wt": "120"
+    },
+    {
+      "id": "m69",
+      "w": "b0",
+      "e": "b3",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Pontiac",
+      "rnd": "Dual vs. Pontiac",
+      "wt": "126"
+    },
+    {
+      "id": "m70",
+      "w": "b0",
+      "e": "b4",
+      "r": "W",
+      "m": "FALL",
+      "det": "3:03",
+      "opp": "Keagan Altherr",
+      "sch": "Amboy",
+      "rnd": "Champ. Round 1",
+      "wt": "120"
+    },
+    {
+      "id": "m71",
+      "w": "b0",
+      "e": "b4",
+      "r": "W",
+      "m": "DEC",
+      "det": "8-5",
+      "opp": "Camryn Chapman",
+      "sch": "Seneca",
+      "rnd": "Quarterfinals",
+      "wt": "120"
+    },
+    {
+      "id": "m72",
+      "w": "b0",
+      "e": "b4",
+      "r": "L",
+      "m": "DEC",
+      "det": "4-0",
+      "opp": "Joseph Williams",
+      "sch": "Aurora (Metea Valley)",
+      "rnd": "Semifinals",
+      "wt": "120"
+    },
+    {
+      "id": "m73",
+      "w": "b0",
+      "e": "b4",
+      "r": "W",
+      "m": "FALL",
+      "det": "3:48",
+      "opp": "Myles Paxton",
+      "sch": "Erie",
+      "rnd": "Cons. Semis",
+      "wt": "120"
+    },
+    {
+      "id": "m74",
+      "w": "b0",
+      "e": "b4",
+      "r": "L",
+      "m": "FALL",
+      "det": "1:53",
+      "opp": "Shamond Chestnut",
+      "sch": "Manteno",
+      "rnd": "3rd Place Match",
+      "wt": "120"
+    },
+    {
+      "id": "m75",
+      "w": "b0",
+      "e": "b5",
+      "r": "L",
+      "m": "MAJOR",
+      "det": "12-3",
+      "opp": "Carlos Ochoa",
+      "sch": "Dwight",
+      "rnd": "Dual vs. Dwight",
+      "wt": "120"
+    },
+    {
+      "id": "m76",
+      "w": "b0",
+      "e": "b5",
+      "r": "W",
+      "m": "FALL",
+      "det": "1:19",
+      "opp": "Rydan Kaufman",
+      "sch": "Colfax (Ridgeview)",
+      "rnd": "Dual vs. Colfax (Ridgeview)",
+      "wt": "120"
+    },
+    {
+      "id": "m77",
+      "w": "b0",
+      "e": "b6",
+      "r": "L",
+      "m": "FALL",
+      "det": "0:47",
+      "opp": "Jake Munsterman",
+      "sch": "Coal City",
+      "rnd": "Dual vs. Coal City",
+      "wt": "120"
+    },
+    {
+      "id": "m78",
+      "w": "b1",
+      "e": "b1",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Bartonville (Limestone)",
+      "rnd": "Dual vs. Bartonville (Limestone)",
+      "wt": "120"
+    },
+    {
+      "id": "m79",
+      "w": "b1",
+      "e": "b1",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Chillicothe (Illinois Valley Central)",
+      "rnd": "Dual vs. Chillicothe (Illinois Valley Central)",
+      "wt": "126"
+    },
+    {
+      "id": "m80",
+      "w": "b1",
+      "e": "b1",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Morton",
+      "rnd": "Dual vs. Morton",
+      "wt": "126"
+    },
+    {
+      "id": "m81",
+      "w": "b1",
+      "e": "b2",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "LaSalle (L.-Peru)",
+      "rnd": "Dual vs. LaSalle (L.-Peru)",
+      "wt": "126"
+    },
+    {
+      "id": "m82",
+      "w": "b1",
+      "e": "b3",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "El Paso (E.P.-Gridley)",
+      "rnd": "Dual vs. El Paso (E.P.-Gridley)",
+      "wt": "126"
+    },
+    {
+      "id": "m83",
+      "w": "b1",
+      "e": "b3",
+      "r": "W",
+      "m": "FALL",
+      "det": "1:10",
+      "opp": "Malcolm Quickel",
+      "sch": "Pontiac",
+      "rnd": "Dual vs. Pontiac",
+      "wt": "120"
+    },
+    {
+      "id": "m84",
+      "w": "b1",
+      "e": "b4",
+      "r": "L",
+      "m": "FALL",
+      "det": "0:22",
+      "opp": "Walter Crisci",
+      "sch": "Aurora (Central Catholic)",
+      "rnd": "Champ. Round 1",
+      "wt": "113"
+    },
+    {
+      "id": "m85",
+      "w": "b1",
+      "e": "b4",
+      "r": "W",
+      "m": "FALL",
+      "det": "1:03",
+      "opp": "Kurt Edens",
+      "sch": "Kewanee (H.S.)",
+      "rnd": "Cons. Round 1",
+      "wt": "113"
+    },
+    {
+      "id": "m86",
+      "w": "b1",
+      "e": "b4",
+      "r": "L",
+      "m": "FALL",
+      "det": "1:06",
+      "opp": "Jacob Borchers",
+      "sch": "Beardstown",
+      "rnd": "Cons. Round 2",
+      "wt": "113"
+    },
+    {
+      "id": "m87",
+      "w": "b2",
+      "e": "b1",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Bartonville (Limestone)",
+      "rnd": "Dual vs. Bartonville (Limestone)",
+      "wt": "132"
+    },
+    {
+      "id": "m88",
+      "w": "b2",
+      "e": "b1",
+      "r": "L",
+      "m": "FALL",
+      "det": "3:06",
+      "opp": "Nicholas Malagon",
+      "sch": "Chillicothe (Illinois Valley Central)",
+      "rnd": "Dual vs. Chillicothe (Illinois Valley Central)",
+      "wt": "132"
+    },
+    {
+      "id": "m89",
+      "w": "b2",
+      "e": "b1",
+      "r": "L",
+      "m": "FALL",
+      "det": "",
+      "opp": "Bryson Noffsinger",
+      "sch": "Morton",
+      "rnd": "Dual vs. Morton",
+      "wt": "132"
+    },
+    {
+      "id": "m90",
+      "w": "b2",
+      "e": "b2",
+      "r": "L",
+      "m": "FALL",
+      "det": "1:58",
+      "opp": "Sam Palacios",
+      "sch": "Plano",
+      "rnd": "Dual vs. Plano",
+      "wt": "126"
+    },
+    {
+      "id": "m91",
+      "w": "b2",
+      "e": "b2",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Peoria (Manual)",
+      "rnd": "Dual vs. Peoria (Manual)",
+      "wt": "132"
+    },
+    {
+      "id": "m92",
+      "w": "b2",
+      "e": "b2",
+      "r": "L",
+      "m": "FALL",
+      "det": "0:56",
+      "opp": "Andre Lewis",
+      "sch": "LaSalle (L.-Peru)",
+      "rnd": "Dual vs. LaSalle (L.-Peru)",
+      "wt": "132"
+    },
+    {
+      "id": "m93",
+      "w": "b2",
+      "e": "b3",
+      "r": "W",
+      "m": "FALL",
+      "det": "",
+      "opp": "Lance Mallory",
+      "sch": "El Paso (E.P.-Gridley)",
+      "rnd": "Dual vs. El Paso (E.P.-Gridley)",
+      "wt": "132"
+    },
+    {
+      "id": "m94",
+      "w": "b2",
+      "e": "b3",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Pontiac",
+      "rnd": "Dual vs. Pontiac",
+      "wt": "120"
+    },
+    {
+      "id": "m95",
+      "w": "b2",
+      "e": "b4",
+      "r": "W",
+      "m": "BYE",
+      "det": "",
+      "opp": "",
+      "sch": "",
+      "rnd": "Cons. Round 1",
+      "wt": "126"
+    },
+    {
+      "id": "m96",
+      "w": "b2",
+      "e": "b4",
+      "r": "L",
+      "m": "FALL",
+      "det": "1:42",
+      "opp": "Bryson Boudreau",
+      "sch": "Peru (St. Bede)",
+      "rnd": "Champ. Round 1",
+      "wt": "126"
+    },
+    {
+      "id": "m97",
+      "w": "b2",
+      "e": "b4",
+      "r": "L",
+      "m": "FALL",
+      "det": "0:29",
+      "opp": "Beau Williams",
+      "sch": "Clifton (Central)",
+      "rnd": "Cons. Round 2",
+      "wt": "126"
+    },
+    {
+      "id": "m98",
+      "w": "b2",
+      "e": "b5",
+      "r": "L",
+      "m": "FALL",
+      "det": "1:50",
+      "opp": "Henry Sassenger",
+      "sch": "Dwight",
+      "rnd": "Dual vs. Dwight",
+      "wt": "126"
+    },
+    {
+      "id": "m99",
+      "w": "b2",
+      "e": "b5",
+      "r": "L",
+      "m": "FALL",
+      "det": "1:00",
+      "opp": "Sawyer Manning",
+      "sch": "Colfax (Ridgeview)",
+      "rnd": "Dual vs. Colfax (Ridgeview)",
+      "wt": "126"
+    },
+    {
+      "id": "m100",
+      "w": "b2",
+      "e": "b6",
+      "r": "L",
+      "m": "FALL",
+      "det": "1:06",
+      "opp": "Tyson Price",
+      "sch": "Coal City",
+      "rnd": "Dual vs. Coal City",
+      "wt": "126"
+    },
+    {
+      "id": "m101",
+      "w": "b2",
+      "e": "b7",
+      "r": "W",
+      "m": "BYE",
+      "det": "",
+      "opp": "",
+      "sch": "",
+      "rnd": "Cons. Round 1",
+      "wt": "126"
+    },
+    {
+      "id": "m102",
+      "w": "b2",
+      "e": "b7",
+      "r": "L",
+      "m": "FALL",
+      "det": "0:44",
+      "opp": "Weston Gibson",
+      "sch": "Birmingham Seaholm",
+      "rnd": "Champ. Round 1",
+      "wt": "126"
+    },
+    {
+      "id": "m103",
+      "w": "b2",
+      "e": "b7",
+      "r": "L",
+      "m": "FALL",
+      "det": "3:40",
+      "opp": "Jose Ornelas",
+      "sch": "Greendale (Martin Luther)",
+      "rnd": "Cons. Round 2",
+      "wt": "126"
+    },
+    {
+      "id": "m104",
+      "w": "b3",
+      "e": "b1",
+      "r": "W",
+      "m": "TECH",
+      "det": "16-1 3:10",
+      "opp": "Logan Keller",
+      "sch": "Bartonville (Limestone)",
+      "rnd": "Dual vs. Bartonville (Limestone)",
+      "wt": "144"
+    },
+    {
+      "id": "m105",
+      "w": "b3",
+      "e": "b1",
+      "r": "L",
+      "m": "FALL",
+      "det": "4:20",
+      "opp": "Hunter Toliver",
+      "sch": "Chillicothe (Illinois Valley Central)",
+      "rnd": "Dual vs. Chillicothe (Illinois Valley Central)",
+      "wt": "144"
+    },
+    {
+      "id": "m106",
+      "w": "b3",
+      "e": "b1",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Morton",
+      "rnd": "Dual vs. Morton",
+      "wt": "144"
+    },
+    {
+      "id": "m107",
+      "w": "b3",
+      "e": "b2",
+      "r": "L",
+      "m": "FALL",
+      "det": "2:26",
+      "opp": "Oliver Wright",
+      "sch": "Plano",
+      "rnd": "Dual vs. Plano",
+      "wt": "144"
+    },
+    {
+      "id": "m108",
+      "w": "b3",
+      "e": "b2",
+      "r": "L",
+      "m": "FALL",
+      "det": "3:18",
+      "opp": "La`Darius Green",
+      "sch": "Peoria (Manual)",
+      "rnd": "Dual vs. Peoria (Manual)",
+      "wt": "144"
+    },
+    {
+      "id": "m109",
+      "w": "b3",
+      "e": "b2",
+      "r": "W",
+      "m": "FALL",
+      "det": "0:30",
+      "opp": "Andrew Ribas",
+      "sch": "LaSalle (L.-Peru)",
+      "rnd": "Dual vs. LaSalle (L.-Peru)",
+      "wt": "144"
+    },
+    {
+      "id": "m110",
+      "w": "b3",
+      "e": "b3",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "El Paso (E.P.-Gridley)",
+      "rnd": "Dual vs. El Paso (E.P.-Gridley)",
+      "wt": "144"
+    },
+    {
+      "id": "m111",
+      "w": "b3",
+      "e": "b3",
+      "r": "L",
+      "m": "FALL",
+      "det": "2:18",
+      "opp": "Kooper Wiles",
+      "sch": "Pontiac",
+      "rnd": "Dual vs. Pontiac",
+      "wt": "144"
+    },
+    {
+      "id": "m112",
+      "w": "b3",
+      "e": "b4",
+      "r": "L",
+      "m": "FALL",
+      "det": "2:47",
+      "opp": "Owen Robinson",
+      "sch": "Clifton (Central)",
+      "rnd": "Champ. Round 1",
+      "wt": "144"
+    },
+    {
+      "id": "m113",
+      "w": "b3",
+      "e": "b4",
+      "r": "L",
+      "m": "FALL",
+      "det": "1:17",
+      "opp": "Buckley Kazmierczak",
+      "sch": "West Chicago (Wheaton Academy)",
+      "rnd": "Cons. Round 1",
+      "wt": "144"
+    },
+    {
+      "id": "m114",
+      "w": "b3",
+      "e": "b5",
+      "r": "W",
+      "m": "FALL",
+      "det": "1:55",
+      "opp": "Tristen Brown",
+      "sch": "Dwight",
+      "rnd": "Dual vs. Dwight",
+      "wt": "144"
+    },
+    {
+      "id": "m115",
+      "w": "b3",
+      "e": "b5",
+      "r": "W",
+      "m": "FALL",
+      "det": "0:29",
+      "opp": "Latham Woodke",
+      "sch": "Colfax (Ridgeview)",
+      "rnd": "Dual vs. Colfax (Ridgeview)",
+      "wt": "144"
+    },
+    {
+      "id": "m116",
+      "w": "b3",
+      "e": "b6",
+      "r": "L",
+      "m": "FALL",
+      "det": "3:43",
+      "opp": "Jason Piatak",
+      "sch": "Coal City",
+      "rnd": "Dual vs. Coal City",
+      "wt": "144"
+    },
+    {
+      "id": "m117",
+      "w": "b3",
+      "e": "b7",
+      "r": "W",
+      "m": "BYE",
+      "det": "",
+      "opp": "",
+      "sch": "",
+      "rnd": "Champ. Round 1",
+      "wt": "144"
+    },
+    {
+      "id": "m118",
+      "w": "b3",
+      "e": "b7",
+      "r": "W",
+      "m": "BYE",
+      "det": "",
+      "opp": "",
+      "sch": "",
+      "rnd": "Cons. Round 2",
+      "wt": "144"
+    },
+    {
+      "id": "m119",
+      "w": "b3",
+      "e": "b7",
+      "r": "L",
+      "m": "FALL",
+      "det": "1:42",
+      "opp": "Luke Lubert",
+      "sch": "Peotone",
+      "rnd": "Quarterfinals",
+      "wt": "144"
+    },
+    {
+      "id": "m120",
+      "w": "b3",
+      "e": "b7",
+      "r": "W",
+      "m": "FALL",
+      "det": "3:32",
+      "opp": "Dominic Lopez",
+      "sch": "Royal Oak HS",
+      "rnd": "Cons. Round 3",
+      "wt": "144"
+    },
+    {
+      "id": "m121",
+      "w": "b3",
+      "e": "b7",
+      "r": "W",
+      "m": "FALL",
+      "det": "3:21",
+      "opp": "Andrew Gabler",
+      "sch": "Greendale (Martin Luther)",
+      "rnd": "Cons. Semis",
+      "wt": "144"
+    },
+    {
+      "id": "m122",
+      "w": "b3",
+      "e": "b7",
+      "r": "L",
+      "m": "FALL",
+      "det": "2:44",
+      "opp": "Luke Lubert",
+      "sch": "Peotone",
+      "rnd": "3rd Place Match",
+      "wt": "144"
+    },
+    {
+      "id": "m123",
+      "w": "b4",
+      "e": "b1",
+      "r": "W",
+      "m": "FALL",
+      "det": "0:24",
+      "opp": "Dean Keller",
+      "sch": "Bartonville (Limestone)",
+      "rnd": "Dual vs. Bartonville (Limestone)",
+      "wt": "144"
+    },
+    {
+      "id": "m124",
+      "w": "b4",
+      "e": "b2",
+      "r": "L",
+      "m": "FALL",
+      "det": "2:10",
+      "opp": "Jose Arias",
+      "sch": "Plano",
+      "rnd": "Dual vs. Plano",
+      "wt": "150"
+    },
+    {
+      "id": "m125",
+      "w": "b4",
+      "e": "b2",
+      "r": "W",
+      "m": "FALL",
+      "det": "1:10",
+      "opp": "Alanzo Flores",
+      "sch": "LaSalle (L.-Peru)",
+      "rnd": "Dual vs. LaSalle (L.-Peru)",
+      "wt": "150"
+    },
+    {
+      "id": "m126",
+      "w": "b4",
+      "e": "b3",
+      "r": "L",
+      "m": "FALL",
+      "det": "",
+      "opp": "Tom Erwin",
+      "sch": "El Paso (E.P.-Gridley)",
+      "rnd": "Dual vs. El Paso (E.P.-Gridley)",
+      "wt": "138"
+    },
+    {
+      "id": "m127",
+      "w": "b4",
+      "e": "b3",
+      "r": "L",
+      "m": "FALL",
+      "det": "1:39",
+      "opp": "Jack Voigts",
+      "sch": "Pontiac",
+      "rnd": "Dual vs. Pontiac",
+      "wt": "138"
+    },
+    {
+      "id": "m128",
+      "w": "b4",
+      "e": "b4",
+      "r": "L",
+      "m": "FALL",
+      "det": "0:56",
+      "opp": "Jack Voigts",
+      "sch": "Pontiac",
+      "rnd": "Champ. Round 1",
+      "wt": "138"
+    },
+    {
+      "id": "m129",
+      "w": "b4",
+      "e": "b4",
+      "r": "L",
+      "m": "FALL",
+      "det": "5:50",
+      "opp": "Brett Goodwin-Stanley",
+      "sch": "Heyworth",
+      "rnd": "Cons. Round 1",
+      "wt": "138"
+    },
+    {
+      "id": "m130",
+      "w": "b4",
+      "e": "b5",
+      "r": "L",
+      "m": "TECH",
+      "det": "16-1 2:40",
+      "opp": "Dalton Delong",
+      "sch": "Dwight",
+      "rnd": "Dual vs. Dwight",
+      "wt": "138"
+    },
+    {
+      "id": "m131",
+      "w": "b4",
+      "e": "b5",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Colfax (Ridgeview)",
+      "rnd": "Dual vs. Colfax (Ridgeview)",
+      "wt": "138"
+    },
+    {
+      "id": "m132",
+      "w": "b4",
+      "e": "b6",
+      "r": "L",
+      "m": "FALL",
+      "det": "1:06",
+      "opp": "Cooper Morris",
+      "sch": "Coal City",
+      "rnd": "Dual vs. Coal City",
+      "wt": "138"
+    },
+    {
+      "id": "m133",
+      "w": "b4",
+      "e": "b7",
+      "r": "W",
+      "m": "BYE",
+      "det": "",
+      "opp": "",
+      "sch": "",
+      "rnd": "Champ. Round 1",
+      "wt": "138"
+    },
+    {
+      "id": "m134",
+      "w": "b4",
+      "e": "b7",
+      "r": "L",
+      "m": "FALL",
+      "det": "3:30",
+      "opp": "Remy Hernandez",
+      "sch": "Hammond Baptist",
+      "rnd": "Quarterfinals",
+      "wt": "138"
+    },
+    {
+      "id": "m135",
+      "w": "b4",
+      "e": "b7",
+      "r": "W",
+      "m": "FALL",
+      "det": "0:41",
+      "opp": "James Dunstan",
+      "sch": "Royal Oak HS",
+      "rnd": "Cons. Round 2",
+      "wt": "138"
+    },
+    {
+      "id": "m136",
+      "w": "b4",
+      "e": "b7",
+      "r": "W",
+      "m": "DEC",
+      "det": "11-4",
+      "opp": "Alfie Vasquez",
+      "sch": "Hammond Baptist",
+      "rnd": "Cons. Round 3",
+      "wt": "138"
+    },
+    {
+      "id": "m137",
+      "w": "b4",
+      "e": "b7",
+      "r": "W",
+      "m": "MFF",
+      "det": "",
+      "opp": "Russell Pann",
+      "sch": "Rochester Hills Lutheran Northwest",
+      "rnd": "Cons. Semis",
+      "wt": "138"
+    },
+    {
+      "id": "m138",
+      "w": "b4",
+      "e": "b7",
+      "r": "L",
+      "m": "FALL",
+      "det": "4:00",
+      "opp": "Remy Hernandez",
+      "sch": "Hammond Baptist",
+      "rnd": "3rd Place Match",
+      "wt": "138"
+    },
+    {
+      "id": "m139",
+      "w": "b5",
+      "e": "b1",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Bartonville (Limestone)",
+      "rnd": "Dual vs. Bartonville (Limestone)",
+      "wt": "150"
+    },
+    {
+      "id": "m140",
+      "w": "b5",
+      "e": "b1",
+      "r": "L",
+      "m": "INJ",
+      "det": "1:52",
+      "opp": "Bradley Allen",
+      "sch": "Chillicothe (Illinois Valley Central)",
+      "rnd": "Dual vs. Chillicothe (Illinois Valley Central)",
+      "wt": "150"
+    },
+    {
+      "id": "m141",
+      "w": "b5",
+      "e": "b1",
+      "r": "W",
+      "m": "FALL",
+      "det": "",
+      "opp": "Keegan Smith",
+      "sch": "Morton",
+      "rnd": "Dual vs. Morton",
+      "wt": "150"
+    },
+    {
+      "id": "m142",
+      "w": "b5",
+      "e": "b2",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Plano",
+      "rnd": "Dual vs. Plano",
+      "wt": "157"
+    },
+    {
+      "id": "m143",
+      "w": "b5",
+      "e": "b2",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Peoria (Manual)",
+      "rnd": "Dual vs. Peoria (Manual)",
+      "wt": "150"
+    },
+    {
+      "id": "m144",
+      "w": "b5",
+      "e": "b4",
+      "r": "W",
+      "m": "FALL",
+      "det": "0:40",
+      "opp": "Felipe Gonzales",
+      "sch": "Mendota",
+      "rnd": "Champ. Round 1",
+      "wt": "150"
+    },
+    {
+      "id": "m145",
+      "w": "b5",
+      "e": "b4",
+      "r": "L",
+      "m": "FALL",
+      "det": "1:17",
+      "opp": "Abayomi Alase",
+      "sch": "Normal (University)",
+      "rnd": "Quarterfinals",
+      "wt": "150"
+    },
+    {
+      "id": "m146",
+      "w": "b5",
+      "e": "b4",
+      "r": "L",
+      "m": "FALL",
+      "det": "1:03",
+      "opp": "Noah Daniels",
+      "sch": "West Chicago (Wheaton Academy)",
+      "rnd": "Cons. Round 2",
+      "wt": "150"
+    },
+    {
+      "id": "m147",
+      "w": "b5",
+      "e": "b5",
+      "r": "W",
+      "m": "FALL",
+      "det": "0:34",
+      "opp": "Dillan Warren",
+      "sch": "Dwight",
+      "rnd": "Dual vs. Dwight",
+      "wt": "150"
+    },
+    {
+      "id": "m148",
+      "w": "b5",
+      "e": "b5",
+      "r": "W",
+      "m": "FALL",
+      "det": "1:40",
+      "opp": "Logan Luehmann",
+      "sch": "Colfax (Ridgeview)",
+      "rnd": "Dual vs. Colfax (Ridgeview)",
+      "wt": "150"
+    },
+    {
+      "id": "m149",
+      "w": "b5",
+      "e": "b6",
+      "r": "L",
+      "m": "FALL",
+      "det": "1:27",
+      "opp": "Roberto Rodriguez",
+      "sch": "Coal City",
+      "rnd": "Dual vs. Coal City",
+      "wt": "150"
+    },
+    {
+      "id": "m150",
+      "w": "b5",
+      "e": "b7",
+      "r": "L",
+      "m": "FALL",
+      "det": "2:58",
+      "opp": "Brody Jackson",
+      "sch": "Royal Oak HS",
+      "rnd": "Quarterfinals",
+      "wt": "150"
+    },
+    {
+      "id": "m151",
+      "w": "b5",
+      "e": "b7",
+      "r": "L",
+      "m": "FALL",
+      "det": "0:57",
+      "opp": "Oliver Tovesson",
+      "sch": "LaGrange Park (Nazareth Academy)",
+      "rnd": "Cons. Round 1",
+      "wt": "150"
+    },
+    {
+      "id": "m152",
+      "w": "b6",
+      "e": "b1",
+      "r": "L",
+      "m": "FALL",
+      "det": "1:00",
+      "opp": "Leo Vigneux",
+      "sch": "Bartonville (Limestone)",
+      "rnd": "Dual vs. Bartonville (Limestone)",
+      "wt": "157"
+    },
+    {
+      "id": "m153",
+      "w": "b6",
+      "e": "b1",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Chillicothe (Illinois Valley Central)",
+      "rnd": "Dual vs. Chillicothe (Illinois Valley Central)",
+      "wt": "165"
+    },
+    {
+      "id": "m154",
+      "w": "b6",
+      "e": "b1",
+      "r": "W",
+      "m": "TECH",
+      "det": "15-0",
+      "opp": "Hank Baker",
+      "sch": "Morton",
+      "rnd": "Dual vs. Morton",
+      "wt": "157"
+    },
+    {
+      "id": "m155",
+      "w": "b6",
+      "e": "b2",
+      "r": "W",
+      "m": "FALL",
+      "det": "1:11",
+      "opp": "Adrian Ortiz",
+      "sch": "Plano",
+      "rnd": "Dual vs. Plano",
+      "wt": "165"
+    },
+    {
+      "id": "m156",
+      "w": "b6",
+      "e": "b2",
+      "r": "W",
+      "m": "FALL",
+      "det": "0:48",
+      "opp": "Azurik Hatcher",
+      "sch": "Peoria (Manual)",
+      "rnd": "Dual vs. Peoria (Manual)",
+      "wt": "157"
+    },
+    {
+      "id": "m157",
+      "w": "b6",
+      "e": "b2",
+      "r": "W",
+      "m": "FALL",
+      "det": "1:30",
+      "opp": "Russell Basye",
+      "sch": "LaSalle (L.-Peru)",
+      "rnd": "Dual vs. LaSalle (L.-Peru)",
+      "wt": "165"
+    },
+    {
+      "id": "m158",
+      "w": "b6",
+      "e": "b3",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "El Paso (E.P.-Gridley)",
+      "rnd": "Dual vs. El Paso (E.P.-Gridley)",
+      "wt": "157"
+    },
+    {
+      "id": "m159",
+      "w": "b6",
+      "e": "b3",
+      "r": "L",
+      "m": "FALL",
+      "det": "3:19",
+      "opp": "Braden Opperman",
+      "sch": "Pontiac",
+      "rnd": "Dual vs. Pontiac",
+      "wt": "157"
+    },
+    {
+      "id": "m160",
+      "w": "b6",
+      "e": "b4",
+      "r": "W",
+      "m": "FALL",
+      "det": "1:45",
+      "opp": "Daniel Stenzel",
+      "sch": "Somonauk",
+      "rnd": "Champ. Round 1",
+      "wt": "157"
+    },
+    {
+      "id": "m161",
+      "w": "b6",
+      "e": "b4",
+      "r": "L",
+      "m": "TECH",
+      "det": "15-0 2:54",
+      "opp": "Tristan Hovey",
+      "sch": "Erie",
+      "rnd": "Quarterfinals",
+      "wt": "157"
+    },
+    {
+      "id": "m162",
+      "w": "b6",
+      "e": "b4",
+      "r": "W",
+      "m": "FALL",
+      "det": "3:47",
+      "opp": "Korbin Breen",
+      "sch": "Clifton (Central)",
+      "rnd": "Cons. Round 2",
+      "wt": "157"
+    },
+    {
+      "id": "m163",
+      "w": "b6",
+      "e": "b4",
+      "r": "W",
+      "m": "TECH",
+      "det": "28-11 4:15",
+      "opp": "Sammy Navejas",
+      "sch": "Amboy",
+      "rnd": "Cons. Round 3",
+      "wt": "157"
+    },
+    {
+      "id": "m164",
+      "w": "b6",
+      "e": "b4",
+      "r": "L",
+      "m": "FALL",
+      "det": "1:02",
+      "opp": "Mason Rod",
+      "sch": "Seneca",
+      "rnd": "Cons. Semis",
+      "wt": "157"
+    },
+    {
+      "id": "m165",
+      "w": "b6",
+      "e": "b4",
+      "r": "L",
+      "m": "FALL",
+      "det": "0:43",
+      "opp": "Cole Russell",
+      "sch": "Pontiac",
+      "rnd": "5th Place Match",
+      "wt": "157"
+    },
+    {
+      "id": "m166",
+      "w": "b6",
+      "e": "b5",
+      "r": "W",
+      "m": "FALL",
+      "det": "0:25",
+      "opp": "Max Veselak",
+      "sch": "Dwight",
+      "rnd": "Dual vs. Dwight",
+      "wt": "157"
+    },
+    {
+      "id": "m167",
+      "w": "b6",
+      "e": "b5",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Colfax (Ridgeview)",
+      "rnd": "Dual vs. Colfax (Ridgeview)",
+      "wt": "157"
+    },
+    {
+      "id": "m168",
+      "w": "b6",
+      "e": "b6",
+      "r": "L",
+      "m": "FALL",
+      "det": "0:39",
+      "opp": "Max Christensen",
+      "sch": "Coal City",
+      "rnd": "Dual vs. Coal City",
+      "wt": "157"
+    },
+    {
+      "id": "m169",
+      "w": "b8",
+      "e": "b7",
+      "r": "W",
+      "m": "BYE",
+      "det": "",
+      "opp": "",
+      "sch": "",
+      "rnd": "Cons. Round 1",
+      "wt": "175"
+    },
+    {
+      "id": "m170",
+      "w": "b8",
+      "e": "b7",
+      "r": "L",
+      "m": "FALL",
+      "det": "0:28",
+      "opp": "Zane Alaiwat",
+      "sch": "Birmingham Seaholm",
+      "rnd": "Champ. Round 1",
+      "wt": "175"
+    },
+    {
+      "id": "m171",
+      "w": "b8",
+      "e": "b7",
+      "r": "L",
+      "m": "FALL",
+      "det": "1:07",
+      "opp": "Jesse Lepein",
+      "sch": "Jackson (Living Word Lutheran)",
+      "rnd": "Cons. Round 2",
+      "wt": "175"
+    },
+    {
+      "id": "m172",
+      "w": "b10",
+      "e": "b1",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Bartonville (Limestone)",
+      "rnd": "Dual vs. Bartonville (Limestone)",
+      "wt": "215"
+    },
+    {
+      "id": "m173",
+      "w": "b10",
+      "e": "b1",
+      "r": "W",
+      "m": "TECH",
+      "det": "18-3 3:41",
+      "opp": "Keegan Witzig",
+      "sch": "Bartonville (Limestone)",
+      "rnd": "Dual vs. Bartonville (Limestone)",
+      "wt": "215"
+    },
+    {
+      "id": "m174",
+      "w": "b10",
+      "e": "b1",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Chillicothe (Illinois Valley Central)",
+      "rnd": "Dual vs. Chillicothe (Illinois Valley Central)",
+      "wt": "215"
+    },
+    {
+      "id": "m175",
+      "w": "b10",
+      "e": "b1",
+      "r": "L",
+      "m": "FALL",
+      "det": "",
+      "opp": "Thatcher Holcombe",
+      "sch": "Morton",
+      "rnd": "Dual vs. Morton",
+      "wt": "215"
+    },
+    {
+      "id": "m176",
+      "w": "b10",
+      "e": "b2",
+      "r": "L",
+      "m": "FALL",
+      "det": "1:12",
+      "opp": "Joseph Lim",
+      "sch": "Plano",
+      "rnd": "Dual vs. Plano",
+      "wt": "215"
+    },
+    {
+      "id": "m177",
+      "w": "b10",
+      "e": "b2",
+      "r": "L",
+      "m": "FALL",
+      "det": "1:30",
+      "opp": "Noah Failor",
+      "sch": "Peoria (Manual)",
+      "rnd": "Dual vs. Peoria (Manual)",
+      "wt": "215"
+    },
+    {
+      "id": "m178",
+      "w": "b10",
+      "e": "b2",
+      "r": "L",
+      "m": "FALL",
+      "det": "0:49",
+      "opp": "Steven Selders",
+      "sch": "LaSalle (L.-Peru)",
+      "rnd": "Dual vs. LaSalle (L.-Peru)",
+      "wt": "215"
+    },
+    {
+      "id": "m179",
+      "w": "b10",
+      "e": "b3",
+      "r": "W",
+      "m": "DEC",
+      "det": "11-6",
+      "opp": "Jackson Jones",
+      "sch": "El Paso (E.P.-Gridley)",
+      "rnd": "Dual vs. El Paso (E.P.-Gridley)",
+      "wt": "215"
+    },
+    {
+      "id": "m180",
+      "w": "b10",
+      "e": "b3",
+      "r": "L",
+      "m": "FALL",
+      "det": "0:38",
+      "opp": "Rory Gonzalez",
+      "sch": "Pontiac",
+      "rnd": "Dual vs. Pontiac",
+      "wt": "215"
+    },
+    {
+      "id": "m181",
+      "w": "b10",
+      "e": "b5",
+      "r": "W",
+      "m": "FALL",
+      "det": "1:29",
+      "opp": "Jayden Raya",
+      "sch": "Dwight",
+      "rnd": "Dual vs. Dwight",
+      "wt": "215"
+    },
+    {
+      "id": "m182",
+      "w": "b10",
+      "e": "b5",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Colfax (Ridgeview)",
+      "rnd": "Dual vs. Colfax (Ridgeview)",
+      "wt": "215"
+    },
+    {
+      "id": "m183",
+      "w": "b10",
+      "e": "b5",
+      "r": "W",
+      "m": "FALL",
+      "det": "1:18",
+      "opp": "Caleigh Meints",
+      "sch": "Colfax (Ridgeview)",
+      "rnd": "Dual vs. Colfax (Ridgeview)",
+      "wt": "285"
+    },
+    {
+      "id": "m184",
+      "w": "b10",
+      "e": "b6",
+      "r": "L",
+      "m": "FALL",
+      "det": "",
+      "opp": "Brody D`Orazio",
+      "sch": "Coal City",
+      "rnd": "Dual vs. Coal City",
+      "wt": "215"
+    },
+    {
+      "id": "m185",
+      "w": "b10",
+      "e": "b7",
+      "r": "W",
+      "m": "BYE",
+      "det": "",
+      "opp": "",
+      "sch": "",
+      "rnd": "Cons. Round 1",
+      "wt": "215"
+    },
+    {
+      "id": "m186",
+      "w": "b10",
+      "e": "b7",
+      "r": "L",
+      "m": "FALL",
+      "det": "1:51",
+      "opp": "Jehoiachin Lawrence",
+      "sch": "Melrose Park (Walther Christian)",
+      "rnd": "Champ. Round 1",
+      "wt": "215"
+    },
+    {
+      "id": "m187",
+      "w": "b10",
+      "e": "b7",
+      "r": "L",
+      "m": "FALL",
+      "det": "3:27",
+      "opp": "Adi Mustafa",
+      "sch": "Chicago (Amundsen)",
+      "rnd": "Cons. Round 2",
+      "wt": "215"
+    },
+    {
+      "id": "m188",
+      "w": "b12",
+      "e": "b1",
+      "r": "W",
+      "m": "FALL",
+      "det": "2:22",
+      "opp": "Breckan Hessing",
+      "sch": "Bartonville (Limestone)",
+      "rnd": "Dual vs. Bartonville (Limestone)",
+      "wt": "285"
+    },
+    {
+      "id": "m189",
+      "w": "b12",
+      "e": "b1",
+      "r": "W",
+      "m": "FALL",
+      "det": "2:35",
+      "opp": "Phillip Vazquez",
+      "sch": "Chillicothe (Illinois Valley Central)",
+      "rnd": "Dual vs. Chillicothe (Illinois Valley Central)",
+      "wt": "285"
+    },
+    {
+      "id": "m190",
+      "w": "b12",
+      "e": "b1",
+      "r": "L",
+      "m": "FALL",
+      "det": "",
+      "opp": "Nathan Gashaw",
+      "sch": "Morton",
+      "rnd": "Dual vs. Morton",
+      "wt": "285"
+    },
+    {
+      "id": "m191",
+      "w": "b12",
+      "e": "b2",
+      "r": "L",
+      "m": "MAJOR",
+      "det": "9-0",
+      "opp": "Jacob Benitez",
+      "sch": "Plano",
+      "rnd": "Dual vs. Plano",
+      "wt": "285"
+    },
+    {
+      "id": "m192",
+      "w": "b12",
+      "e": "b2",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Peoria (Manual)",
+      "rnd": "Dual vs. Peoria (Manual)",
+      "wt": "285"
+    },
+    {
+      "id": "m193",
+      "w": "b12",
+      "e": "b2",
+      "r": "L",
+      "m": "FALL",
+      "det": "0:56",
+      "opp": "Gabriel Arevalo",
+      "sch": "LaSalle (L.-Peru)",
+      "rnd": "Dual vs. LaSalle (L.-Peru)",
+      "wt": "285"
+    },
+    {
+      "id": "m194",
+      "w": "b12",
+      "e": "b3",
+      "r": "L",
+      "m": "FALL",
+      "det": "",
+      "opp": "Bentley Von Ruden",
+      "sch": "El Paso (E.P.-Gridley)",
+      "rnd": "Dual vs. El Paso (E.P.-Gridley)",
+      "wt": "285"
+    },
+    {
+      "id": "m195",
+      "w": "b12",
+      "e": "b4",
+      "r": "L",
+      "m": "FALL",
+      "det": "3:36",
+      "opp": "Logan Haverback",
+      "sch": "Beardstown",
+      "rnd": "Champ. Round 1",
+      "wt": "285"
+    },
+    {
+      "id": "m196",
+      "w": "b12",
+      "e": "b4",
+      "r": "L",
+      "m": "FALL",
+      "det": "2:57",
+      "opp": "Hunter McCullough",
+      "sch": "Pontiac",
+      "rnd": "Cons. Round 1",
+      "wt": "285"
+    },
+    {
+      "id": "m197",
+      "w": "b12",
+      "e": "b5",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Dwight",
+      "rnd": "Dual vs. Dwight",
+      "wt": "285"
+    },
+    {
+      "id": "m198",
+      "w": "b12",
+      "e": "b5",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Colfax (Ridgeview)",
+      "rnd": "Dual vs. Colfax (Ridgeview)",
+      "wt": "285"
+    },
+    {
+      "id": "m199",
+      "w": "b12",
+      "e": "b6",
+      "r": "L",
+      "m": "FALL",
+      "det": "",
+      "opp": "Gabriel Hamilton",
+      "sch": "Coal City",
+      "rnd": "Dual vs. Coal City",
+      "wt": "285"
+    },
+    {
+      "id": "m200",
+      "w": "b12",
+      "e": "b7",
+      "r": "W",
+      "m": "BYE",
+      "det": "",
+      "opp": "",
+      "sch": "",
+      "rnd": "Cons. Round 1",
+      "wt": "285"
+    },
+    {
+      "id": "m201",
+      "w": "b12",
+      "e": "b7",
+      "r": "L",
+      "m": "DEC",
+      "det": "5-3",
+      "opp": "John Martinez",
+      "sch": "Chicago (Amundsen)",
+      "rnd": "Champ. Round 1",
+      "wt": "285"
+    },
+    {
+      "id": "m202",
+      "w": "b12",
+      "e": "b7",
+      "r": "W",
+      "m": "DEC",
+      "det": "8-1",
+      "opp": "James Almond",
+      "sch": "Melrose Park (Walther Christian)",
+      "rnd": "Cons. Round 2",
+      "wt": "285"
+    },
+    {
+      "id": "m203",
+      "w": "b12",
+      "e": "b7",
+      "r": "L",
+      "m": "FALL",
+      "det": "0:55",
+      "opp": "Caleb Rupe",
+      "sch": "Lutheran Westland",
+      "rnd": "Cons. Round 3",
+      "wt": "285"
+    },
+    {
+      "id": "m204",
+      "w": "b13",
+      "e": "b1",
+      "r": "L",
+      "m": "FALL",
+      "det": "5:41",
+      "opp": "tyson williams",
+      "sch": "Bartonville (Limestone)",
+      "rnd": "Dual vs. Bartonville (Limestone)",
+      "wt": "285"
+    },
+    {
+      "id": "m205",
+      "w": "b13",
+      "e": "b2",
+      "r": "L",
+      "m": "TECH",
+      "det": "18-3 4:09",
+      "opp": "Mason Barajas",
+      "sch": "Plano",
+      "rnd": "Dual vs. Plano",
+      "wt": "285"
+    },
+    {
+      "id": "m206",
+      "w": "b13",
+      "e": "b2",
+      "r": "W",
+      "m": "FALL",
+      "det": "1:12",
+      "opp": "Alah Charles",
+      "sch": "Peoria (Manual)",
+      "rnd": "Dual vs. Peoria (Manual)",
+      "wt": "285"
+    },
+    {
+      "id": "m207",
+      "w": "b13",
+      "e": "b2",
+      "r": "L",
+      "m": "FALL",
+      "det": "0:36",
+      "opp": "Hector Orozco",
+      "sch": "LaSalle (L.-Peru)",
+      "rnd": "Dual vs. LaSalle (L.-Peru)",
+      "wt": "285"
+    },
+    {
+      "id": "m208",
+      "w": "b13",
+      "e": "b3",
+      "r": "L",
+      "m": "FALL",
+      "det": "",
+      "opp": "Hunter McCullough",
+      "sch": "Pontiac",
+      "rnd": "Dual vs. Pontiac",
+      "wt": "285"
+    },
+    {
+      "id": "m209",
+      "w": "b13",
+      "e": "b6",
+      "r": "L",
+      "m": "FALL",
+      "det": "0:30",
+      "opp": "Carson Dearth",
+      "sch": "Coal City",
+      "rnd": "Dual vs. Coal City",
+      "wt": "285"
+    }
+  ],
+  "placements": [
+    {
+      "w": "g1",
+      "e": "g5",
+      "place": 1
+    },
+    {
+      "w": "g1",
+      "e": "g7",
+      "place": 3
+    },
+    {
+      "w": "g2",
+      "e": "g5",
+      "place": 2
+    },
+    {
+      "w": "g3",
+      "e": "g5",
+      "place": 1
+    },
+    {
+      "w": "g3",
+      "e": "g7",
+      "place": 6
+    },
+    {
+      "w": "g4",
+      "e": "g7",
+      "place": 3
+    },
+    {
+      "w": "b0",
+      "e": "b4",
+      "place": 4
+    },
+    {
+      "w": "b6",
+      "e": "b4",
+      "place": 6
+    },
+    {
+      "w": "b3",
+      "e": "b7",
+      "place": 4
+    },
+    {
+      "w": "b4",
+      "e": "b7",
+      "place": 4
+    }
+  ],
+  "pending": [
+    {
+      "w": "b0",
+      "e": "b6",
+      "wt": "120",
+      "opp": "Blake Anderson",
+      "sch": "Peotone"
+    },
+    {
+      "w": "b1",
+      "e": "b6",
+      "wt": "113",
+      "opp": "Jimmy O`connor",
+      "sch": "Peotone"
+    },
+    {
+      "w": "b2",
+      "e": "b6",
+      "wt": "126",
+      "opp": "Hector Estrada",
+      "sch": "Peotone"
+    },
+    {
+      "w": "b3",
+      "e": "b6",
+      "wt": "144",
+      "opp": "Luke Lubert",
+      "sch": "Peotone"
+    },
+    {
+      "w": "b4",
+      "e": "b6",
+      "wt": "138",
+      "opp": "Mason Buczowski",
+      "sch": "Peotone"
+    },
+    {
+      "w": "b5",
+      "e": "b6",
+      "wt": "150",
+      "opp": "Unknown",
+      "sch": "Peotone"
+    },
+    {
+      "w": "b6",
+      "e": "b6",
+      "wt": "165",
+      "opp": "Wayde Beechy",
+      "sch": "Peotone"
+    },
+    {
+      "w": "b8",
+      "e": "b6",
+      "wt": "175",
+      "opp": "Colby Janeliunas",
+      "sch": "Peotone"
+    },
+    {
+      "w": "b10",
+      "e": "b6",
+      "wt": "215",
+      "opp": "Unknown",
+      "sch": "Peotone"
+    },
+    {
+      "w": "b12",
+      "e": "b6",
+      "wt": "285",
+      "opp": "Nathan Durano",
+      "sch": "Peotone"
+    },
+    {
+      "w": "b13",
+      "e": "b6",
+      "wt": "285",
+      "opp": "Bentley Daoud",
+      "sch": "Peotone"
+    }
+  ]
+}

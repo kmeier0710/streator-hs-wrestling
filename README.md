@@ -1,1 +1,1 @@
-# streator-hs-wrestling
+# Streator Wrestling Stats
