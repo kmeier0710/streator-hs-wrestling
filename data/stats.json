@@ -440,7 +440,7 @@
       "loc": "Streator Township HS",
       "kind": "Duals",
       "team": "Streator 41, St. Bede 36 · Ottawa 45, Streator 24",
-      "note": "Partial results. Streator vs. Mendota: no dual result is posted. Ottawa 45, Streator 24 and the Ottawa bouts are from Shaw Local.",
+      "note": "Partial results. Streator vs. Mendota: no dual result is posted. Ottawa 45, Streator 24 and the Ottawa bouts are from Shaw Local; TrackWrestling lists more Ottawa bouts. TrackWrestling lists the Mendota bouts without results.",
       "src": [
         "floDec17B",
         "shawDec17",
@@ -3437,6 +3437,54 @@
       "sch": "Ottawa",
       "rnd": "Dual vs. Ottawa",
       "wt": "157"
+    },
+    {
+      "id": "m231",
+      "w": "b1",
+      "e": "b8",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Ottawa",
+      "rnd": "Dual vs. Ottawa",
+      "wt": "113"
+    },
+    {
+      "id": "m232",
+      "w": "b2",
+      "e": "b8",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Ottawa",
+      "rnd": "Dual vs. Ottawa",
+      "wt": "126"
+    },
+    {
+      "id": "m233",
+      "w": "b8",
+      "e": "b8",
+      "r": "L",
+      "m": "FALL",
+      "det": "0:55",
+      "opp": "Wyatt Mix",
+      "sch": "Ottawa",
+      "rnd": "Dual vs. Ottawa",
+      "wt": "175"
+    },
+    {
+      "id": "m234",
+      "w": "b8",
+      "e": "b8",
+      "r": "W",
+      "m": "DEC",
+      "det": "21-15",
+      "opp": "Angel Escobar",
+      "sch": "Ottawa",
+      "rnd": "Dual vs. Ottawa",
+      "wt": "175"
     },
     {
       "id": "m222",
