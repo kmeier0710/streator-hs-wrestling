@@ -129,6 +129,18 @@
     "maxpreps": {
       "label": "MaxPreps – Streator wrestling",
       "url": "https://www.maxpreps.com/il/streator/streator-bulldogs/wrestling/"
+    },
+    "floDec17B": {
+      "label": "FloWrestling – Dec 17 boys results (Streator w/ Ottawa, Mendota, St. Bede)",
+      "url": "https://www.flowrestling.org/events/16427068/results"
+    },
+    "floDec17G": {
+      "label": "FloWrestling – Dec 17 girls results (Streator w/ Ottawa, Mendota, St. Bede)",
+      "url": "https://www.flowrestling.org/events/16427083/results"
+    },
+    "shawDec17": {
+      "label": "Shaw Local – Wes Weatherford leads Ottawa boys past Streator on the mats (Dec 18)",
+      "url": "https://www.shawlocal.com/illinois-valley/2026/12/18/wes-weatherford-leads-ottawa-boys-past-streator-on-the-mats/"
     }
   },
   "wrestlers": [
@@ -425,11 +437,13 @@
       "g": "B",
       "name": "Streator w/ Ottawa, Mendota, St. Bede",
       "date": "2026-12-17",
-      "loc": "",
+      "loc": "Streator Township HS",
       "kind": "Duals",
-      "team": "",
-      "note": "Today. No results posted yet.",
+      "team": "Streator 41, St. Bede 36 · Ottawa 45, Streator 24",
+      "note": "Partial results. Streator vs. Mendota: no dual result is posted. Ottawa 45, Streator 24 and the Ottawa bouts are from Shaw Local.",
       "src": [
+        "floDec17B",
+        "shawDec17",
         "twB"
       ]
     },
@@ -654,11 +668,12 @@
       "g": "G",
       "name": "Streator w/ Ottawa, Mendota, St. Bede",
       "date": "2026-12-17",
-      "loc": "",
+      "loc": "Streator Township HS",
       "kind": "Duals",
-      "team": "",
-      "note": "Today. No results posted yet.",
+      "team": "Streator 15, Ottawa 54 · Streator 24, Mendota 24",
+      "note": "Partial results. Streator vs. St. Bede: no dual result is posted. FloWrestling lists Streator 24, Mendota 24 with no winner marked.",
       "src": [
+        "floDec17G",
         "twG"
       ]
     },
@@ -3266,6 +3281,246 @@
       "sch": "Coal City",
       "rnd": "Dual vs. Coal City",
       "wt": "285"
+    },
+    {
+      "id": "m210",
+      "w": "b0",
+      "e": "b8",
+      "r": "W",
+      "m": "TECH",
+      "det": "15-0",
+      "opp": "Bryson Boudreau",
+      "sch": "Peru (St. Bede)",
+      "rnd": "Dual vs. Peru (St. Bede)",
+      "wt": "120"
+    },
+    {
+      "id": "m211",
+      "w": "b2",
+      "e": "b8",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Peru (St. Bede)",
+      "rnd": "Dual vs. Peru (St. Bede)",
+      "wt": "126"
+    },
+    {
+      "id": "m212",
+      "w": "b4",
+      "e": "b8",
+      "r": "L",
+      "m": "FALL",
+      "det": "0:20",
+      "opp": "Max Moreno",
+      "sch": "Peru (St. Bede)",
+      "rnd": "Dual vs. Peru (St. Bede)",
+      "wt": "132"
+    },
+    {
+      "id": "m213",
+      "w": "b5",
+      "e": "b8",
+      "r": "W",
+      "m": "FALL",
+      "det": "1:16",
+      "opp": "Kristopher Penaverde",
+      "sch": "Peru (St. Bede)",
+      "rnd": "Dual vs. Peru (St. Bede)",
+      "wt": "150"
+    },
+    {
+      "id": "m214",
+      "w": "b6",
+      "e": "b8",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Peru (St. Bede)",
+      "rnd": "Dual vs. Peru (St. Bede)",
+      "wt": "157"
+    },
+    {
+      "id": "m215",
+      "w": "b8",
+      "e": "b8",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Peru (St. Bede)",
+      "rnd": "Dual vs. Peru (St. Bede)",
+      "wt": "175"
+    },
+    {
+      "id": "m216",
+      "w": "b11",
+      "e": "b8",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Peru (St. Bede)",
+      "rnd": "Dual vs. Peru (St. Bede)",
+      "wt": "285"
+    },
+    {
+      "id": "m217",
+      "w": "b12",
+      "e": "b8",
+      "r": "L",
+      "m": "FALL",
+      "det": "1:10",
+      "opp": "Wes Weatherford",
+      "sch": "Ottawa",
+      "rnd": "Dual vs. Ottawa",
+      "wt": "285"
+    },
+    {
+      "id": "m218",
+      "w": "b4",
+      "e": "b8",
+      "r": "L",
+      "m": "DEC",
+      "det": "15-8",
+      "opp": "Ethan Stiles",
+      "sch": "Ottawa",
+      "rnd": "Dual vs. Ottawa",
+      "wt": "132"
+    },
+    {
+      "id": "m219",
+      "w": "b5",
+      "e": "b8",
+      "r": "L",
+      "m": "FALL",
+      "det": "1:21",
+      "opp": "Ashton Hodek",
+      "sch": "Ottawa",
+      "rnd": "Dual vs. Ottawa",
+      "wt": "150"
+    },
+    {
+      "id": "m220",
+      "w": "b0",
+      "e": "b8",
+      "r": "W",
+      "m": "FALL",
+      "det": "0:28",
+      "opp": "Kaiden Kinkade",
+      "sch": "Ottawa",
+      "rnd": "Dual vs. Ottawa",
+      "wt": "120"
+    },
+    {
+      "id": "m221",
+      "w": "b6",
+      "e": "b8",
+      "r": "W",
+      "m": "FALL",
+      "det": "2:35",
+      "opp": "Jerome Bridwell",
+      "sch": "Ottawa",
+      "rnd": "Dual vs. Ottawa",
+      "wt": "157"
+    },
+    {
+      "id": "m222",
+      "w": "g1",
+      "e": "g8",
+      "r": "W",
+      "m": "DEC",
+      "det": "8-5",
+      "opp": "Lily Gwaltney",
+      "sch": "Ottawa",
+      "rnd": "Dual vs. Ottawa",
+      "wt": "115"
+    },
+    {
+      "id": "m223",
+      "w": "g2",
+      "e": "g8",
+      "r": "W",
+      "m": "FALL",
+      "det": "5:22",
+      "opp": "Ciara Bolf",
+      "sch": "Ottawa",
+      "rnd": "Dual vs. Ottawa",
+      "wt": "120"
+    },
+    {
+      "id": "m224",
+      "w": "g3",
+      "e": "g8",
+      "r": "W",
+      "m": "FALL",
+      "det": "1:44",
+      "opp": "Alexis Rogers",
+      "sch": "Ottawa",
+      "rnd": "Dual vs. Ottawa",
+      "wt": "125"
+    },
+    {
+      "id": "m225",
+      "w": "g4",
+      "e": "g8",
+      "r": "L",
+      "m": "FALL",
+      "det": "3:38",
+      "opp": "Jaiyden Provance",
+      "sch": "Ottawa",
+      "rnd": "Dual vs. Ottawa",
+      "wt": "130"
+    },
+    {
+      "id": "m226",
+      "w": "g1",
+      "e": "g8",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Mendota",
+      "rnd": "Dual vs. Mendota",
+      "wt": "115"
+    },
+    {
+      "id": "m227",
+      "w": "g2",
+      "e": "g8",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Mendota",
+      "rnd": "Dual vs. Mendota",
+      "wt": "120"
+    },
+    {
+      "id": "m228",
+      "w": "g3",
+      "e": "g8",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Mendota",
+      "rnd": "Dual vs. Mendota",
+      "wt": "125"
+    },
+    {
+      "id": "m229",
+      "w": "g4",
+      "e": "g8",
+      "r": "W",
+      "m": "FORFEIT",
+      "det": "",
+      "opp": "Unknown",
+      "sch": "Mendota",
+      "rnd": "Dual vs. Mendota",
+      "wt": "130"
     }
   ],
   "placements": [
