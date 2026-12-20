@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "today": "2026-12-17",
+  "today": "2026-12-19",
   "weights": {
     "B": [
       "106",
@@ -141,6 +141,10 @@
     "shawDec17": {
       "label": "Shaw Local – Wes Weatherford leads Ottawa boys past Streator on the mats (Dec 18)",
       "url": "https://www.shawlocal.com/illinois-valley/2026/12/18/wes-weatherford-leads-ottawa-boys-past-streator-on-the-mats/"
+    },
+    "floClinton": {
+      "label": "FloWrestling – Clinton Holiday Invitational results",
+      "url": "https://www.flowrestling.org/events/16415678-clinton-holiday-invitational/results"
     }
   },
   "wrestlers": [
@@ -465,12 +469,13 @@
       "g": "B",
       "name": "Clinton Holiday Invitational",
       "date": "2026-12-19",
-      "loc": "",
+      "loc": "Clinton High School",
       "kind": "Tournament",
-      "team": "",
-      "note": "",
+      "team": "13th of 17 · 59.5 pts",
+      "note": "TrackWrestling brackets and FloWrestling results agree on all 25 bouts. Ved Chaudhari placed 2nd at 144, Brody Sliker 5th at 120, Keegan Spellious 8th at 120, Sebastian Flores 8th at 138 and Bruxton Chalkey 12th at 150. Round 6 at 120 was Brody Sliker over teammate Keegan Spellious.",
       "src": [
-        "twB"
+        "twB",
+        "floClinton"
       ]
     },
     {
@@ -3701,6 +3706,306 @@
       "sch": "El Paso (E.P.-Gridley)",
       "rnd": "Dual vs. El Paso (E.P.-Gridley)",
       "wt": "130"
+    },
+    {
+      "id": "m245",
+      "w": "b0",
+      "e": "b10",
+      "r": "W",
+      "m": "FALL",
+      "det": "2:47",
+      "opp": "Ezekiel Advincula",
+      "sch": "Heyworth",
+      "rnd": "Round 1",
+      "wt": "120"
+    },
+    {
+      "id": "m246",
+      "w": "b0",
+      "e": "b10",
+      "r": "L",
+      "m": "FALL",
+      "det": "2:39",
+      "opp": "Clayton Brodbeck",
+      "sch": "Warrensburg (W.-Latham)",
+      "rnd": "Round 2",
+      "wt": "120"
+    },
+    {
+      "id": "m247",
+      "w": "b0",
+      "e": "b10",
+      "r": "W",
+      "m": "FALL",
+      "det": "2:44",
+      "opp": "Rydan Kaufman",
+      "sch": "Colfax (Ridgeview)",
+      "rnd": "Round 4",
+      "wt": "120"
+    },
+    {
+      "id": "m248",
+      "w": "b0",
+      "e": "b10",
+      "r": "W",
+      "m": "TECH",
+      "det": "18-2 2:35",
+      "opp": "Mikel Powell",
+      "sch": "Bismarck (B.-Henning-Rossville-Alvin)",
+      "rnd": "Round 5",
+      "wt": "120"
+    },
+    {
+      "id": "m249",
+      "w": "b0",
+      "e": "b10",
+      "r": "W",
+      "m": "FALL",
+      "det": "1:53",
+      "opp": "Keegan Spellious",
+      "sch": "Streator (Twp.)",
+      "rnd": "Round 6",
+      "wt": "120"
+    },
+    {
+      "id": "m250",
+      "w": "b1",
+      "e": "b10",
+      "r": "L",
+      "m": "FALL",
+      "det": "2:43",
+      "opp": "Callen Schoolman",
+      "sch": "Clifton (Central)",
+      "rnd": "Round 1",
+      "wt": "120"
+    },
+    {
+      "id": "m251",
+      "w": "b1",
+      "e": "b10",
+      "r": "W",
+      "m": "FALL",
+      "det": "2:00",
+      "opp": "Konnor Demko-Eastin",
+      "sch": "DeLand (D.-Weldon)",
+      "rnd": "Round 2",
+      "wt": "120"
+    },
+    {
+      "id": "m252",
+      "w": "b1",
+      "e": "b10",
+      "r": "W",
+      "m": "MAJOR",
+      "det": "20-10",
+      "opp": "Mikel Powell",
+      "sch": "Bismarck (B.-Henning-Rossville-Alvin)",
+      "rnd": "Round 4",
+      "wt": "120"
+    },
+    {
+      "id": "m253",
+      "w": "b1",
+      "e": "b10",
+      "r": "L",
+      "m": "FALL",
+      "det": "1:59",
+      "opp": "Rydan Kaufman",
+      "sch": "Colfax (Ridgeview)",
+      "rnd": "Round 5",
+      "wt": "120"
+    },
+    {
+      "id": "m254",
+      "w": "b1",
+      "e": "b10",
+      "r": "L",
+      "m": "FALL",
+      "det": "1:53",
+      "opp": "Brody Sliker",
+      "sch": "Streator (Twp.)",
+      "rnd": "Round 6",
+      "wt": "120"
+    },
+    {
+      "id": "m255",
+      "w": "b4",
+      "e": "b10",
+      "r": "W",
+      "m": "FALL",
+      "det": "2:58",
+      "opp": "Hunter Phillips",
+      "sch": "Clinton",
+      "rnd": "Round 1",
+      "wt": "138"
+    },
+    {
+      "id": "m256",
+      "w": "b4",
+      "e": "b10",
+      "r": "L",
+      "m": "DEC",
+      "det": "13-1 SV",
+      "opp": "Brayden Messmore",
+      "sch": "Bismarck (B.-Henning-Rossville-Alvin)",
+      "rnd": "Round 2",
+      "wt": "138"
+    },
+    {
+      "id": "m257",
+      "w": "b4",
+      "e": "b10",
+      "r": "W",
+      "m": "FALL",
+      "det": "0:51",
+      "opp": "Kole Karnes",
+      "sch": "DeLand (D.-Weldon)",
+      "rnd": "Round 3",
+      "wt": "138"
+    },
+    {
+      "id": "m258",
+      "w": "b4",
+      "e": "b10",
+      "r": "L",
+      "m": "TECH",
+      "det": "17-0 4:00",
+      "opp": "Eli Beaty",
+      "sch": "Metro East Lutheran",
+      "rnd": "Consolation Bracket",
+      "wt": "138"
+    },
+    {
+      "id": "m259",
+      "w": "b4",
+      "e": "b10",
+      "r": "L",
+      "m": "FALL",
+      "det": "2:44",
+      "opp": "Edwin Rutledge",
+      "sch": "Heyworth",
+      "rnd": "7th Place Match",
+      "wt": "138"
+    },
+    {
+      "id": "m260",
+      "w": "b3",
+      "e": "b10",
+      "r": "W",
+      "m": "FALL",
+      "det": "0:59",
+      "opp": "Latham Woodke",
+      "sch": "Colfax (Ridgeview)",
+      "rnd": "Round 1",
+      "wt": "144"
+    },
+    {
+      "id": "m261",
+      "w": "b3",
+      "e": "b10",
+      "r": "W",
+      "m": "FALL",
+      "det": "2:49",
+      "opp": "Kale Kitchens",
+      "sch": "Bismarck (B.-Henning-Rossville-Alvin)",
+      "rnd": "Round 2",
+      "wt": "144"
+    },
+    {
+      "id": "m262",
+      "w": "b3",
+      "e": "b10",
+      "r": "L",
+      "m": "FALL",
+      "det": "1:48",
+      "opp": "Vance Johnson",
+      "sch": "Westville",
+      "rnd": "Round 4",
+      "wt": "144"
+    },
+    {
+      "id": "m263",
+      "w": "b3",
+      "e": "b10",
+      "r": "W",
+      "m": "FALL",
+      "det": "0:30",
+      "opp": "Jackson Kelly",
+      "sch": "Clifton (Central)",
+      "rnd": "Round 5",
+      "wt": "144"
+    },
+    {
+      "id": "m264",
+      "w": "b3",
+      "e": "b10",
+      "r": "W",
+      "m": "FALL",
+      "det": "1:20",
+      "opp": "Aidyn Thomas",
+      "sch": "Lincoln",
+      "rnd": "Round 6",
+      "wt": "144"
+    },
+    {
+      "id": "m265",
+      "w": "b5",
+      "e": "b10",
+      "r": "L",
+      "m": "TECH",
+      "det": "15-0 1:19",
+      "opp": "AJ Alase",
+      "sch": "Normal (University)",
+      "rnd": "Round 1",
+      "wt": "150"
+    },
+    {
+      "id": "m266",
+      "w": "b5",
+      "e": "b10",
+      "r": "L",
+      "m": "TECH",
+      "det": "17-1 1:23",
+      "opp": "Johnathan Peters",
+      "sch": "Farmington",
+      "rnd": "Round 2",
+      "wt": "150"
+    },
+    {
+      "id": "m267",
+      "w": "b5",
+      "e": "b10",
+      "r": "W",
+      "m": "FALL",
+      "det": "1:59",
+      "opp": "Andrew Bregin",
+      "sch": "DeLand (D.-Weldon)",
+      "rnd": "Round 3",
+      "wt": "150"
+    },
+    {
+      "id": "m268",
+      "w": "b5",
+      "e": "b10",
+      "r": "L",
+      "m": "FALL",
+      "det": "1:02",
+      "opp": "Mason Randall",
+      "sch": "DeLand (D.-Weldon)",
+      "rnd": "Consolation Bracket",
+      "wt": "150"
+    },
+    {
+      "id": "m269",
+      "w": "b5",
+      "e": "b10",
+      "r": "L",
+      "m": "FALL",
+      "det": "2:58",
+      "opp": "Michael Montemar",
+      "sch": "Warrensburg (W.-Latham)",
+      "rnd": "11th Place Match",
+      "wt": "150"
     }
   ],
   "placements": [
@@ -3753,6 +4058,31 @@
       "w": "b4",
       "e": "b7",
       "place": 4
+    },
+    {
+      "w": "b3",
+      "e": "b10",
+      "place": 2
+    },
+    {
+      "w": "b0",
+      "e": "b10",
+      "place": 5
+    },
+    {
+      "w": "b1",
+      "e": "b10",
+      "place": 8
+    },
+    {
+      "w": "b4",
+      "e": "b10",
+      "place": 8
+    },
+    {
+      "w": "b5",
+      "e": "b10",
+      "place": 12
     }
   ],
   "pending": [
