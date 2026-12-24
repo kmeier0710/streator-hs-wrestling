@@ -5,7 +5,6 @@ export function emptySt() {
 export function addM(total, match) {
   if (match.m === "NC") return;
   if (match.m === "BYE") {
-    total.W += 1;
     total.byes += 1;
     return;
   }

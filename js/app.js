@@ -970,8 +970,8 @@ function pill(n) {
 }
 
 function badge(kind) {
-  const win = kind === "W" || kind === "B";
-  const nc = kind === "N";
+  const win = kind === "W";
+  const nc = kind === "N" || kind === "B";
   const label = kind === "B" ? "B" : nc ? "NC" : win ? "W" : "L";
   return h("span", {
     style: {
@@ -1061,7 +1061,7 @@ function boardView() {
       ]),
       rows,
     ], { overflow: "hidden" }),
-    muted(wrestlers().length + " wrestlers · 2026-27 season · TrackWrestling bouts checked against FloWrestling (duplicates counted once). Byes count as wins." + tail),
+    muted(wrestlers().length + " wrestlers · 2026-27 season · TrackWrestling bouts checked against FloWrestling (duplicates counted once). Byes are shown but not counted." + tail),
   ]);
 }
 
