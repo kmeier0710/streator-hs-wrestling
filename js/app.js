@@ -1426,7 +1426,7 @@ function profileView(wid) {
   const wrestler = byW(wid);
   if (!wrestler) return muted("That wrestler is not on this roster.");
   const total = stOf(wid);
-  const evs = events().filter((event) => teamMatches().some((match) => match.w === wid && match.e === event.id) || state.stats.pending.some((row) => row.w === wid && row.e === event.id));
+  const evs = events().filter((event) => teamMatches().some((match) => match.w === wid && match.e === event.id) || state.stats.pending.some((row) => row.w === wid && row.e === event.id)).sort((a, b) => b.date.localeCompare(a.date) || events().indexOf(b) - events().indexOf(a));
   const editing = state.panel === "edit-wrestler";
   return h("div", {}, [
     h("div", { style: { display: "flex", gap: "8px", alignItems: "center", marginBottom: "8px", flexWrap: "wrap" } }, [
