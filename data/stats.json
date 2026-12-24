@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "today": "2026-12-19",
+  "today": "2026-12-24",
   "weights": {
     "B": [
       "106",
@@ -145,6 +145,14 @@
     "floClinton": {
       "label": "FloWrestling – Clinton Holiday Invitational results",
       "url": "https://www.flowrestling.org/events/16415678-clinton-holiday-invitational/results"
+    },
+    "floBoiler": {
+      "label": "FloWrestling – 2026 Boilermaker Battle Girls Tournament results",
+      "url": "https://www.flowrestling.org/events/16627084-boilermaker-battle-girls-tournament/results"
+    },
+    "shawBoiler": {
+      "label": "Shaw Local – Times Tuesday Roundup (Dec 23)",
+      "url": "https://www.shawlocal.com/illinois-valley/2026/12/23/seneca-finishes-6th-fieldcrest-9th-at-coop-christmas-classic-the-times-tuesday-roundup/"
     }
   },
   "wrestlers": [
@@ -687,12 +695,14 @@
       "g": "G",
       "name": "Boilermaker Battle",
       "date": "2026-12-22",
-      "loc": "",
+      "loc": "Bradley-Bourbonnais, Bradley",
       "kind": "Tournament",
       "team": "",
-      "note": "",
+      "note": "TrackWrestling and FloWrestling agree on all 14 entries (11 bouts plus 3 byes). Payton Henson placed 1st at 125, Addison Yacko 2nd at 115 and Lailah Vaughn 4th at 110. Team score is not posted.",
       "src": [
-        "twG"
+        "twG",
+        "floBoiler",
+        "shawBoiler"
       ]
     },
     {
@@ -4006,6 +4016,174 @@
       "sch": "Warrensburg (W.-Latham)",
       "rnd": "11th Place Match",
       "wt": "150"
+    },
+    {
+      "id": "m270",
+      "w": "g1",
+      "e": "g9",
+      "r": "W",
+      "m": "BYE",
+      "det": "",
+      "opp": "",
+      "sch": "",
+      "rnd": "Champ. Round 1",
+      "wt": "115"
+    },
+    {
+      "id": "m271",
+      "w": "g1",
+      "e": "g9",
+      "r": "W",
+      "m": "FALL",
+      "det": "1:28",
+      "opp": "Shania Davison",
+      "sch": "Plainfield (Central)",
+      "rnd": "Quarterfinals",
+      "wt": "115"
+    },
+    {
+      "id": "m272",
+      "w": "g1",
+      "e": "g9",
+      "r": "W",
+      "m": "FALL",
+      "det": "2:42",
+      "opp": "Anni Romo",
+      "sch": "South Elgin",
+      "rnd": "Semifinals",
+      "wt": "115"
+    },
+    {
+      "id": "m273",
+      "w": "g1",
+      "e": "g9",
+      "r": "L",
+      "m": "DEC",
+      "det": "4-0",
+      "opp": "Kate Wochner",
+      "sch": "Fithian (Oakwood)",
+      "rnd": "1st Place Match",
+      "wt": "115"
+    },
+    {
+      "id": "m274",
+      "w": "g2",
+      "e": "g9",
+      "r": "W",
+      "m": "BYE",
+      "det": "",
+      "opp": "",
+      "sch": "",
+      "rnd": "Champ. Round 1",
+      "wt": "110"
+    },
+    {
+      "id": "m275",
+      "w": "g2",
+      "e": "g9",
+      "r": "W",
+      "m": "FALL",
+      "det": "0:18",
+      "opp": "Aleyna Nelson",
+      "sch": "Peoria (Manual)",
+      "rnd": "Champ. Round 2",
+      "wt": "110"
+    },
+    {
+      "id": "m276",
+      "w": "g2",
+      "e": "g9",
+      "r": "L",
+      "m": "TECH",
+      "det": "23-7 5:47",
+      "opp": "Ava Schlichting",
+      "sch": "Machesney Park (Harlem)",
+      "rnd": "Quarterfinals",
+      "wt": "110"
+    },
+    {
+      "id": "m277",
+      "w": "g2",
+      "e": "g9",
+      "r": "W",
+      "m": "FALL",
+      "det": "2:31",
+      "opp": "Mercedez Romero",
+      "sch": "Plainfield (South)",
+      "rnd": "Cons. Round 3",
+      "wt": "110"
+    },
+    {
+      "id": "m278",
+      "w": "g2",
+      "e": "g9",
+      "r": "W",
+      "m": "FALL",
+      "det": "2:16",
+      "opp": "Monserrat Alvarez",
+      "sch": "South Elgin",
+      "rnd": "Cons. Round 4",
+      "wt": "110"
+    },
+    {
+      "id": "m279",
+      "w": "g2",
+      "e": "g9",
+      "r": "L",
+      "m": "MAJOR",
+      "det": "12-2",
+      "opp": "Ava Schlichting",
+      "sch": "Machesney Park (Harlem)",
+      "rnd": "3rd Place Match",
+      "wt": "110"
+    },
+    {
+      "id": "m280",
+      "w": "g3",
+      "e": "g9",
+      "r": "W",
+      "m": "BYE",
+      "det": "",
+      "opp": "",
+      "sch": "",
+      "rnd": "Champ. Round 1",
+      "wt": "125"
+    },
+    {
+      "id": "m281",
+      "w": "g3",
+      "e": "g9",
+      "r": "W",
+      "m": "FALL",
+      "det": "2:45",
+      "opp": "Jadeyn Klingenberg",
+      "sch": "Princeton",
+      "rnd": "Quarterfinals",
+      "wt": "125"
+    },
+    {
+      "id": "m282",
+      "w": "g3",
+      "e": "g9",
+      "r": "W",
+      "m": "FALL",
+      "det": "1:21",
+      "opp": "Clara Parks-Fried",
+      "sch": "Chicago (Lane)",
+      "rnd": "Semifinals",
+      "wt": "125"
+    },
+    {
+      "id": "m283",
+      "w": "g3",
+      "e": "g9",
+      "r": "W",
+      "m": "FALL",
+      "det": "5:06",
+      "opp": "Sabryna Banda",
+      "sch": "Plainfield (Central)",
+      "rnd": "1st Place Match",
+      "wt": "125"
     }
   ],
   "placements": [
@@ -4083,6 +4261,21 @@
       "w": "b5",
       "e": "b10",
       "place": 12
+    },
+    {
+      "w": "g3",
+      "e": "g9",
+      "place": 1
+    },
+    {
+      "w": "g1",
+      "e": "g9",
+      "place": 2
+    },
+    {
+      "w": "g2",
+      "e": "g9",
+      "place": 4
     }
   ],
   "pending": [
